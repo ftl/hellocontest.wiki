@@ -14,7 +14,7 @@ This is the directory that the file selection dialog starts in, whenever you wan
 
 # Default Station Information
 
-This station information is used when you reset the [contest settings](wiki/Contest-Settings).
+This station information is used when you reset the [contest settings](wiki/Contest-Settings). The `callsign` field contains the callsign that you are actually using in the contest (for example a club call), while the `operator` field contains your personal callsign. The `locator` field contains your maidenhead locator that is used to calculate the beam direction and distance to other stations.
 
 ```
 "station": {
