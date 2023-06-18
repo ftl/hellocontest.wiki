@@ -1,12 +1,20 @@
-The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If the file is missing when Hello Contest is started, it is automatically created and filled with a default configuration.
+The configuration is stored in file `~/.config/hamradio/hellocontest.json`. It contains the defaults for contest settings and the configuration of hardware and connections to other systems (for example dx clusters).
 
-# Default Directory for Logfiles
+The file is loaded only once when Hello Contest is started. If you change it while Hello Contest is running, you need to restart the application to see the effects of your configuration changes.
+
+If the file is missing when Hello Contest is started, it is automatically created and filled with a default configuration.
+
+# Default Directory for Log Files
+
+This is the directory that the file selection dialog starts in, whenever you want to open or save a contest log file.
 
 ```
 "log_directory": "$HOME/"
 ```
 
-# Station Information
+# Default Station Information
+
+This station information is used when you reset the contest settings.
 
 ```
 "station": {
