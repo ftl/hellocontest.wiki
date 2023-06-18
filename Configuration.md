@@ -1,12 +1,12 @@
 The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If the file is missing when Hello Contest is started, it is automatically created and filled with a default configuration.
 
-## Default Directory for Logfiles
+# Default Directory for Logfiles
 
 ```
 "log_directory": "$HOME/"
 ```
 
-## Station Information
+# Station Information
 
 ```
 "station": {
@@ -16,7 +16,7 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 }
 ```
 
-## Default Contest Settings
+# Default Contest Settings
 
 ```
 "contest": {
@@ -27,7 +27,7 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 }
 ```
 
-## Radio Configuration
+# Radio Configuration
 
 ```
 "radios": [
@@ -49,7 +49,7 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 	}
 ]
 
-## Keyer Hardware Configuration
+# Keyer Hardware Configuration
 
 ```
 "keyers": [
@@ -60,7 +60,7 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 	}
 ],
 
-## Keyer Settings
+# Keyer Settings
 
 ```
 "keyer_settings": {
@@ -69,7 +69,7 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 },
 ```
 
-## Keyer Presets
+# Keyer Presets
 
 ```
 "keyer_presets": [
@@ -91,13 +91,13 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 ],
 ```
 
-## Spot Liftime
+# Spot Liftime
 
 ```
 "spot_lifetime": "10m",
 ```
 
-## Spot Sources
+# Spot Sources
 
 ```
 "spot_sources": [
