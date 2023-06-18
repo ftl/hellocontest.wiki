@@ -1,8 +1,6 @@
-# Hello Contest
-
 Hello Contest is a simple logging application for ham radio contests for Linux. It is written in Go using [gotk3](https://github.com/gotk3) for the UI. As I'm using this only for CW contests on HF, the program might not be very useful for other modes or higher frequencies.
 
-## Features
+# Features
 
 * Calculate points, multis, and score per band and in total. The calculation is done using the [conval](https://github.com/ftl/conval) library. You can select the contest definition in the settings dialog (File > Settings).
 * Show the current rate of QSOs, points, and multis in a comprehensive graphic.
@@ -16,7 +14,7 @@ Hello Contest is a simple logging application for ham radio contests for Linux. 
 * Use the [Hamlib daemon](https://github.com/Hamlib/Hamlib), the [TCI protocol](https://github.com/maksimus1210/TCI), or the [cwdaemon](https://github.com/acerion/cwdaemon) to transmit CW macros.
 * Export the logbook as [Cabrillo](https://wwrof.org/cabrillo/), [ADIF](http://adif.org), CSV, or call history.
 
-## Ideas for the Future
+# Ideas for the Future
 
 * Bandscope to visualize spots in the frequency spectrum
 * Improve the spot list to focus on the relevant spots
@@ -24,3 +22,8 @@ Hello Contest is a simple logging application for ham radio contests for Linux. 
 * SO2R
 * Real-time score submission to https://www.3830scores.com, http://contest.run, or https://contestonlinescore.com
 * Enter Sends Message
+
+# Where to go from here?
+
+* [Installation](wiki/Installation)
+* [First Steps](wiki/First-Steps)
