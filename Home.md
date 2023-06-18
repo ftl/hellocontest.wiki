@@ -15,3 +15,11 @@ Hello Contest is a simple logging application for ham radio contests for Linux. 
 * Connect to your transceiver through the [Hamlib network protocol](https://github.com/Hamlib/Hamlib) or the [TCI protocol](https://github.com/maksimus1210/TCI) to keep the band and mode information in sync.
 * Use the [Hamlib daemon](https://github.com/Hamlib/Hamlib), the [TCI protocol](https://github.com/maksimus1210/TCI), or the [cwdaemon](https://github.com/acerion/cwdaemon) to transmit CW macros.
 * Export the logbook as [Cabrillo](https://wwrof.org/cabrillo/), [ADIF](http://adif.org), CSV, or call history.
+
+## Ideas for the Future
+
+* Bandscope to visualize spots in the frequency spectrum
+* Improve the spot list to focus on the relevant spots
+* SO2R
+* Real-time score submission to https://www.3830scores.com, http://contest.run, or https://contestonlinescore.com
+* Enter Sends Message
