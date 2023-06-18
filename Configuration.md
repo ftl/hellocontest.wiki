@@ -48,6 +48,7 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 		}
 	}
 ]
+```
 
 # Keyer Hardware Configuration
 
@@ -58,7 +59,8 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 		"type": "cwdaemon",
 		"address": "localhost:6789"
 	}
-],
+]
+```
 
 # Keyer Settings
 
@@ -66,7 +68,7 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 "keyer_settings": {
 	"wpm": 25,
 	"preset": "Default",
-},
+}
 ```
 
 # Keyer Presets
@@ -88,13 +90,13 @@ The configuration is stored in file `~/.config/hamradio/hellocontest.json`. If t
 			"nr {{.MyNumber}} {{.MyXchange}} {{.MyNumber}} {{.MyXchange}}"
 		]
 	}
-],
+]
 ```
 
 # Spot Liftime
 
 ```
-"spot_lifetime": "10m",
+"spot_lifetime": "10m"
 ```
 
 # Spot Sources
