@@ -4,6 +4,8 @@ The file is loaded only once when Hello Contest is started. If you change it whi
 
 If the file is missing when Hello Contest is started, it is automatically created and filled with a default configuration.
 
+There is currently no way to change the configuration through the UI of Hello Contest, but you can open it in a text editor from the main menu (File > Open Configuration File...).
+
 # Default Directory for Log Files
 
 This is the directory that the file selection dialog starts in, whenever you want to open or save a contest log file.
