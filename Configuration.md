@@ -22,7 +22,7 @@ This station information is used when you reset the [contest settings](wiki/Cont
 "station": {
 	"callsign": "DL0ABC",
 	"operator": "DL1ABC",
-	"locator": "AA00zz"
+	"locator": "AA00xx"
 }
 ```
 
