@@ -142,7 +142,7 @@ You can configure several sources for spots which can be activated in the main m
 
 Spots can be filtered: `"filter": "continent"` accepts only spots from the same continent as the station's callsign, `"filter": "country"` accepts only from the same country.
 
-Hello Contest differentiates between different types of spot sources, where each type has a certain degree of reliability and a color code assigned. The color of a specific spot is determined by its most reliably source.
+Hello Contest differentiates between different types of spot sources, where each type has a certain degree of reliability and a color code assigned. When a spot is coming from multiple sources, the color of this spot is determined by its most reliable source.
 
 | Spot Type | Color | Description |
 |-|-|-|
