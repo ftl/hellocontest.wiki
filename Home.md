@@ -1,4 +1,4 @@
-Hello Contest is a simple logging application for ham radio contests for Linux. It is written in Go using [gotk3](https://github.com/gotk3) for the UI. As I'm using this only for CW contests on HF, the program might not be very useful for other modes or higher frequencies.
+Hello Contest is a simple logging application for ham radio contests for Linux. It is written in Go using [gotk3](https://github.com/gotk3) for the UI. As I'm using this only for CW contests on HF, I have no idea how useful this program is for other modes or higher frequencies. If you have any suggestions, please don't hesitate and create an [issue](https://github.com/ftl/hellocontest/issues).
 
 # Features
 
