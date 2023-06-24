@@ -39,14 +39,19 @@ This station information is used when you reset the [contest settings](wiki/Cont
 
 # Radio Configuration
 
+You can configure several radios, the one that is actively used by Hello Contest is selected in the main menu (Radio > ...). Hello Contest can either use the "Hamlib NET rigctl" protocol (`"type": "hamlib"`) or the TCI protocol (`"type": "tci"`) to connect to the radio.
+
+For each radio, you can define which [keyer hardware](#keyer-hardware) is used for this radio. If the radio has a keyer that can be used over CAT, use `"keyer": "radio"`. Otherwise just use the name of the keyer hardware configuration.
+
+For TCI radios that can have multiple "TRX", you can select the trx to be used in the radio's "options" section (see the example below). By default the TRX number 0 is used.
+
 ```
 "radios": [
 	{
 		"name": "Hamlib Radio",
 		"type": "hamlib",
 		"address": "localhost:4532",
-		"keyer": "local cwdaemon",
-		"options": null
+		"keyer": "local cwdaemon"
 	},
 	{
 		"name": "TCI Radio",
@@ -74,6 +79,8 @@ This station information is used when you reset the [contest settings](wiki/Cont
 
 # Keyer Settings
 
+These settings are used to initialize the keyer settings of a new contest. If you change the speed or the keyer macros later in the contest, those settings are persisted and used from then on.
+
 ```
 "keyer_settings": {
 	"wpm": 25,
@@ -82,6 +89,8 @@ This station information is used when you reset the [contest settings](wiki/Cont
 ```
 
 # Keyer Presets
+
+Keyer presets are a named set of keyer macros for s&p and run working mode. Hello Contest currently supports four macros per working mode. You can select the active preset in the main window. If you make any changes to the macros in the main window, those changes are stored with the contest data.
 
 ```
 "keyer_presets": [
@@ -104,6 +113,8 @@ This station information is used when you reset the [contest settings](wiki/Cont
 ```
 
 # Spot Liftime
+
+The default lifetime of a spot. If there are no new spots for a station for this period, the spot is removed from the spot list.
 
 ```
 "spot_lifetime": "10m"
