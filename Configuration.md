@@ -41,7 +41,7 @@ This station information is used when you reset the [contest settings](wiki/Cont
 
 You can configure several radios, the one that is actively used by Hello Contest is selected in the main menu (Radio > ...). Hello Contest can either use the "Hamlib NET rigctl" protocol (`"type": "hamlib"`) or the TCI protocol (`"type": "tci"`) to connect to the radio.
 
-For each radio, you can define which [keyer hardware](#keyer-hardware) is used for this radio. If the radio has a keyer that can be used over CAT, use `"keyer": "radio"`. Otherwise just use the name of the keyer hardware configuration.
+For each radio, you can define which [keyer hardware](#keyer-hardware-configuration) is used for this radio. If the radio has a keyer that can be used over CAT, use `"keyer": "radio"`. Otherwise just use the name of the keyer hardware configuration.
 
 For TCI radios that can have multiple "TRX", you can select the trx to be used in the radio's "options" section (see the example below). By default the TRX number 0 is used.
 
@@ -66,6 +66,8 @@ For TCI radios that can have multiple "TRX", you can select the trx to be used i
 ```
 
 # Keyer Hardware Configuration
+
+You can configure several keyer hardware. Currently only the type [`cwdaemon`](https://github.com/acerion/cwdaemon) can be used. Support for winkeyer will be added in the future.
 
 ```
 "keyers": [
@@ -112,6 +114,20 @@ Keyer presets are a named set of keyer macros for s&p and run working mode. Hell
 ]
 ```
 
+The following placeholders can be used:
+
+| Placeholder | Description |
+|-|-|
+| MyCall | the station callsign |
+| MyReport | my report |
+| MyNumber | my QSO number, using t for 0 and n for 9 |
+| MyXchange | all configured exchange fields concatenated, except report and number |
+| MyExchange | all configured exchange fields concatenated, including report and number |
+| MyExchange_n_ | the n-th configured exchange field, as is (for example `MyExchange1`)|
+| MyExchange_n_Number | the n-th configured exchange field as number, using t for 0 and n for 9 (for example `MyExchange1Number`)|
+| TheirCall | their callsign |
+
+
 # Spot Liftime
 
 The default lifetime of a spot. If there are no new spots for a station for this period, the spot is removed from the spot list.
@@ -121,6 +137,20 @@ The default lifetime of a spot. If there are no new spots for a station for this
 ```
 
 # Spot Sources
+
+You can configure several sources for spots which can be activated in the main menu (Bandmap > ...). Multiple spot sources can be active at the same time.
+
+Spots can be filtered: `"filter": "continent"` accepts only spots from the same continent as the station's callsign, `"filter": "country"` accepts only from the same country.
+
+Hello Contest differentiates between different types of spot sources, where each type has a certain degree of reliability and a color code assigned. The color of a specific spot is determined by its most reliably source.
+
+| Spot Type | Color | Description |
+|-|-|-|
+| worked | gray | already worked station |
+| manual | white | manually marked in the bandmap (Bandmap > Mark in Bandmap) |
+| skimmer | fuchsia | a locally running skimmer that only spots stations you can actually hear |
+| rbn | yellow | a dx cluster that provides spots from remotely running rbn skimmers |
+| cluster | cyan | a dx cluster that provides spots reported by humans |
 
 ```
 "spot_sources": [
