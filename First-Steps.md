@@ -27,3 +27,5 @@ As a last step, the [settings](wiki/Contest-Settings) dialog opens.
 Here you can change all the details about the contest you want to participate in. See [contest settings](wiki/Contest-Settings) for a detailed description of all options.
 
 When you close this dialog you are ready to log QSOs.
+
+![main window cwops empty](https://github.com/ftl/hellocontest/assets/340928/d233c4c0-a864-4061-8077-adde81dad530)
