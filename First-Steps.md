@@ -1,11 +1,11 @@
 # Start Hello Contest for the first time
 On the first start, Hello Contest uses the default configuration and creates an empty contest log named `current.log` in the current working directory. No contest definition is selected. To do anything useful, you must first adapt the configuration settings to your needs.
 
-# Edit the [configuration file](wiki/Configuration)
+# Edit the [configuration file](https://github.com/ftl/hellocontest/wiki/Configuration)
 Open the configuration file using "File > Open Configuration File..." in the main menu.
 ![menu file open configuration](https://github.com/ftl/hellocontest/assets/340928/6993c4c1-ab62-4082-a46f-a4f2b70909cd)
 
-Edit the configuration to your needs, see [Configuration](wiki/Configuration) for a detailed description of all configuration settings.
+Edit the configuration to your needs, see [Configuration](https://github.com/ftl/hellocontest/wiki/Configuration) for a detailed description of all configuration settings.
 
 Restart Hello Contest to apply the changes in the configuration file.
 
@@ -24,7 +24,7 @@ As a last step, the [settings](wiki/Contest-Settings) dialog opens.
 
 ![dialog settings cwops](https://github.com/ftl/hellocontest/assets/340928/a1a684fc-481a-47c8-86f9-3c0cef4e019b)
 
-Here you can change all the details about the contest you want to participate in. See [contest settings](wiki/Contest-Settings) for a detailed description of all options.
+Here you can change all the details about the contest you want to participate in. See [contest settings](https://github.com/ftl/hellocontest/wiki/Contest-Settings) for a detailed description of all options.
 
 When you close this dialog you are ready to log QSOs.
 
