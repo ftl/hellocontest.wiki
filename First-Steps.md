@@ -11,14 +11,17 @@ Restart Hello Contest to apply the changes in the configuration file.
 
 # Start a Contest
 To start a new contest, use the menu item "File > New" from the main menu.
+
 ![menu file new](https://github.com/ftl/hellocontest/assets/340928/5e30c8f0-ce21-4ac7-bda3-00b172709609)
 
 This opens a dialog that lets you select a contest definition and enter a name for the contest.
+
 ![dialog new](https://github.com/ftl/hellocontest/assets/340928/1411cc7e-52c4-4bcd-8616-2ba41dcb76f8)
 
 When closing this dialog with the "New" button, a file selection dialog shows up that lets you select where you want to store the contest log file. The contest name is also proposed as filename, but you may change the filename to your liking.
 
 As a last step, the [settings](wiki/Contest-Settings) dialog opens.
+
 ![dialog settings cwops](https://github.com/ftl/hellocontest/assets/340928/a1a684fc-481a-47c8-86f9-3c0cef4e019b)
 
 Here you can change all the details about the contest you want to participate in. See [contest settings](wiki/Contest-Settings) for a detailed description of all options.
