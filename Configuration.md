@@ -1,4 +1,4 @@
-The configuration is stored in file `~/.config/hamradio/hellocontest.json`. It contains the defaults for [contest settings](wiki/Contest-Settings) and the configuration of hardware and connections to other systems (for example dx clusters). Everything that is related to a contest is stored within the contest log file (see [contest settings](https://github.com/ftl/hellocontest/wiki/Contest-Settings)).
+The configuration is stored in file `~/.config/hamradio/hellocontest.json`. It contains the defaults for [contest settings](Contest-Settings) and the configuration of hardware and connections to other systems (for example dx clusters). Everything that is related to a contest is stored within the contest log file (see [contest settings](Contest-Settings)).
 
 The file is loaded only once when Hello Contest is started. If you change it while Hello Contest is running, you need to restart the application to see the effects of your configuration changes.
 
@@ -16,7 +16,7 @@ This is the directory that the file selection dialog starts in, whenever you wan
 
 # Default Station Information
 
-This station information is used when you reset the [contest settings](wiki/Contest-Settings). The `callsign` field contains the callsign that you are actually using in the contest (for example a club call), while the `operator` field contains your personal callsign. The `locator` field contains your maidenhead locator that is used to calculate the beam direction and distance to other stations.
+This station information is used when you reset the [contest settings](Contest-Settings). The `callsign` field contains the callsign that you are actually using in the contest (for example a club call), while the `operator` field contains your personal callsign. The `locator` field contains your maidenhead locator that is used to calculate the beam direction and distance to other stations.
 
 ```
 "station": {
