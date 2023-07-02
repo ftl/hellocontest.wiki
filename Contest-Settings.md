@@ -1,4 +1,4 @@
-The contest settings control everything that is related to the currently running contest. When starting a new contest, the settings are initialized using the defaults from the [configuration file](https://github.com/ftl/hellocontest/wiki/Configuration). After this initialization, every change to the contest settings is stored in the contest log file, the changes have no effect on the configuration file.
+The contest settings control everything that is related to the currently running contest. When starting a new contest, the settings are initialized using the defaults from the [configuration file](Configuration). After this initialization, every change to the contest settings is stored in the contest log file, the changes have no effect on the configuration file.
 
 The contest settings dialog is opened using "File > Settings..." in the main menu. All changes are effective once you close the dialog.
 
@@ -13,7 +13,7 @@ The **Callsign** field contains the call that you are using in the contest (for 
 Hello Contest uses the [conval](https://github.com/ftl/conval) library to do all the calculation of points and multis. Therefor you need to select the contest definition from the **Definition** drop down list. This selection also controls everything else that is defined in the contest rules:
 
 * which exchange fields are available,
-* how callsigns are visualized in the [callsign information](https://github.com/ftl/hellocontest/wiki/Callsign-Information) and [spots](https://github.com/ftl/hellocontest/wiki/Spots) windows,
+* how callsigns are visualized in the [callsign information](Callsign-Information) and [spots](Spots) windows,
 * how the exchange values are predicted,
 * the duration of the contest.
 
@@ -52,7 +52,7 @@ Below the call history filename, you can select for each exchange field, which c
 
 # Rate Goals
 
-The **Rate Goals** are used to visualize your current performance in the [score](https://github.com/ftl/hellocontest/wiki/Score) and [QSO rate](https://github.com/ftl/hellocontest/wiki/QSO-Rate) windows. You may provide goals for
+The **Rate Goals** are used to visualize your current performance in the [score](https://github.com/ftl/hellocontest/wiki/Score) and [QSO rate](QSO-Rate) windows. You may provide goals for
 
 * QSOs per hour
 * Points per hour
