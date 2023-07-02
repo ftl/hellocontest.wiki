@@ -25,5 +25,5 @@ Hello Contest is a simple logging application for ham radio contests for Linux. 
 
 # Where to go from here?
 
-* [Installation](wiki/Installation)
-* [First Steps](wiki/First-Steps)
+* [Installation](https://github.com/ftl/hellocontest/wiki/Installation)
+* [First Steps](https://github.com/ftl/hellocontest/wiki/First-Steps)
