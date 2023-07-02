@@ -1,4 +1,4 @@
-The configuration is stored in file `~/.config/hamradio/hellocontest.json`. It contains the defaults for [contest settings](wiki/Contest-Settings) and the configuration of hardware and connections to other systems (for example dx clusters). Everything that is related to a contest is stored within the contest log file (see [contest settings](wiki/Contest-Settings)).
+The configuration is stored in file `~/.config/hamradio/hellocontest.json`. It contains the defaults for [contest settings](wiki/Contest-Settings) and the configuration of hardware and connections to other systems (for example dx clusters). Everything that is related to a contest is stored within the contest log file (see [contest settings](https://github.com/ftl/hellocontest/wiki/Contest-Settings)).
 
 The file is loaded only once when Hello Contest is started. If you change it while Hello Contest is running, you need to restart the application to see the effects of your configuration changes.
 
