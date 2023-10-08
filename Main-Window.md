@@ -60,6 +60,6 @@ The main window's bottom line shows indicators for the availability of external 
 | Radio | Hello Contest can communicate with the selected radio. (Radio menu) |
 | CW | Hello Contest can communicate with the selected CW keyer. (Radio menu) |
 | DXCC | Hello Contest has access to the latest DXCC database ([cty.dat](https://www.country-files.com/contest/)). |
-| SCP | Hello Contest has access to the latest [Supercheck Partial](http://supercheckpartial.com/) database. |
+| SCP | Hello Contest has access to the latest [Super Check Partial](http://supercheckpartial.com/) database. |
 | CH | Hello Contest has access to the selected call history file ([Contest Settings, Call History](https://github.com/ftl/hellocontest/wiki/Contest-Settings#call-history))
 
