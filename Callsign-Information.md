@@ -9,7 +9,7 @@ In the upper part, you see the details about the callsign itself:
 - the predicted exchange (on the right)
 - the points and multis for this stations, according the the contest rules (on the right)
 
-In the lower part, you see similar callsigns that were found in the [super check partial](http://supercheckpartial.com/) database and the call history file.
+In the lower part, you see similar callsigns that were found in the [super check partial](https://github.com/ftl/hellocontest/wiki/External-Databases#super-check-partial-database) database and the call history file.
 
 - different characters are underlined
 - callsigns where the exchange can be predicted are written in italic, using a bigger font
