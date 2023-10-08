@@ -51,7 +51,7 @@ Below the last macro, you can change the CW speed. This value is also stored in 
 
 # Status of External Systems and Databases
 
-The main window's bottom line shows indicators for the availability of external systems and databases that are used by Hello Contest. Each indicator is grayed out, if the corresponding system or database is currently not available.
+The main window's bottom line shows indicators for the availability of external systems and [databases](https://github.com/ftl/hellocontest/wiki/External-Databases) that are used by Hello Contest. Each indicator is grayed out, if the corresponding system or database is currently not available.
 
 ![main status](https://github.com/ftl/hellocontest/assets/340928/5decd9dc-b90a-42de-a341-595ca2175dfc)
 
@@ -59,7 +59,7 @@ The main window's bottom line shows indicators for the availability of external 
 |-|-|
 | Radio | Hello Contest can communicate with the selected radio. (Radio menu) |
 | CW | Hello Contest can communicate with the selected CW keyer. (Radio menu) |
-| DXCC | Hello Contest has access to the latest DXCC database ([cty.dat](https://www.country-files.com/contest/)). |
-| SCP | Hello Contest has access to the latest [Super Check Partial](http://supercheckpartial.com/) database. |
-| CH | Hello Contest has access to the selected call history file ([Contest Settings, Call History](https://github.com/ftl/hellocontest/wiki/Contest-Settings#call-history))
+| DXCC | Hello Contest has access to the latest DXCC database ([cty.dat](https://github.com/ftl/hellocontest/wiki/External-Databases#amateur-radio-country-list)). |
+| SCP | Hello Contest has access to the latest [Super Check Partial](https://github.com/ftl/hellocontest/wiki/External-Databases#super-check-partial-database) database. |
+| CH | Hello Contest has access to the selected call history file ([Contest Settings, Call History](https://github.com/ftl/hellocontest/wiki/External-Databases#call-history-files))
 
