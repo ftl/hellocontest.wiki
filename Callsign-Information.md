@@ -1,6 +1,6 @@
 The Callsign Information window shows additional information about the currently entered callsign, using the external databases.
 
-![callsign information raw](https://github.com/ftl/hellocontest/assets/340928/1fa683ef-6be3-4d1f-b17a-7eca876f310d)
+![callsign information raw](https://github.com/ftl/hellocontest/assets/340928/d545720c-c4e5-40c6-b910-6e6e8b3e9181)
 
 In the upper part, you see the details about the callsign itself:
 
