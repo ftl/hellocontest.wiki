@@ -13,6 +13,15 @@ This is the directory that the file selection dialog starts in, whenever you wan
 ```
 "log_directory": "$HOME/"
 ```
+# Listening Port for HamDXMap
+
+Hello Contest allows to connect with a locally opened instance of [F5UII's HamDXMap] to show the currently worked station on the map. To activate this feature, set the `ham_dx_map_port` setting and enter the same port number in HamDXMap.
+
+```
+"ham_dx_map_port": 17300
+```
+
+Be aware that this parameter takes an integer value greater than zero (not a string). If this parameter is not set, or is set to zero, the websocket endpoint will not be started.
 
 # Default Station Information
 
