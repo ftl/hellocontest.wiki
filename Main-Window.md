@@ -33,6 +33,14 @@ The callsign field also accepts some commands. Just enter the command and hit th
 | Band | 40m | Switch the VFO into this band |
 | @Callsign | @W1AW | Tune the VFO to the frequency where this station was spotted |
 
+## Keyboard Shortcuts in the QSO Fields
+| Shortcut | Function |
+|-|-|
+| Alt+1 .. Alt+9 | Select the proposed callsign with the corresponding indicator number in parentheses. |
+| Space | Go to the next entry field. |
+| Ctrl+Space | Go to the next `.`-placeholder in the callsign field. |
+| ? | Send "<callsign>?" (when in the callsign field) or "nr?" (in any other exchange field). |
+
 # VFO Control
 
 Between the QSO list and the input fields, the current frequency of your radio's VFO is displayed.
