@@ -40,6 +40,8 @@ The callsign field also accepts some commands. Just enter the command and hit th
 | Space | Go to the next entry field. |
 | Ctrl+Space | Go to the next `.`-placeholder in the callsign field. |
 | ? | Send "<callsign>?" (when in the callsign field) or "nr?" (in any other exchange field). |
+| Esc | Stop transmitting CW. |
+| 2x Esc | Clear all QSO fields. |
 
 # VFO Control
 
