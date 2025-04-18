@@ -6,11 +6,11 @@ Hello Contest's main window contains everything you need to work through the con
 - macros for the CW keyer
 - status indicators for all integrated external systems and databases
 
-![main raw](https://github.com/ftl/hellocontest/assets/340928/b8849fdd-c6f4-4550-802e-1c89c10de1d6)
+![main raw](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_filled.png)
 
 # QSO Input
 
-![main qso input](https://github.com/ftl/hellocontest/assets/340928/02b675df-8792-4f82-b6d6-7658048c87a9)
+![main qso input](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_entry.png)
 
 - Use the Space key to move between the input fields (except the fields for your own exchange).
 - Use the Enter key to log a new QSO with the current content of the input fields.
@@ -18,6 +18,12 @@ Hello Contest's main window contains everything you need to work through the con
 - When moving out of the callsign field, all the empty exchange fields will be prefilled with the predicted exchange data. Simply change the input exchange field before logging the QSO, if the prediction was wrong.
 - When a new QSO was logged, the input fields for "their" data will be cleared and the cursor is set into the callsign field.
 - If a required input field is empty, the cursor is set into this field, and an error message is shown below the input fields, describing the problem.
+
+If a callsign or an exchange value can be predicted, this information is shown in the line above the entry fields:
+- (1) Shows the best matching callsign, based on the call history and supercheck databases, or the callsign on the current frequency, based on the spot list. Use `Alt+Enter` to copy this callsign into the callsign entry field.
+- (2) Shows the predicted exchange values, based on the call history database and previous contacts in this contest. When you leave the callsign entry field using the `Tab`or `Space` key, the predicted exchange values are copied into the corresponding entry fields, if those are empty.
+- (3) Shows the value of a contact with the entered callsign, based on the contest scoring rules and the previous QSOs.
+- (4) The line below the entry fields shows additional information about the entered callsign, based on the call history database and the DXCC country list.
 
 ## Editing a QSO
 
@@ -42,12 +48,13 @@ The callsign field also accepts some commands. Just enter the command and hit th
 | ? | Send "<callsign>?" (when in the callsign field) or "nr?" (in any other exchange field). |
 | Esc | Stop transmitting CW. |
 | 2x Esc | Clear all QSO fields. |
+| Ctrl+P | Replace the currently entered exchange values with the predicted exchange. |
 
 # VFO Control
 
 Between the QSO list and the input fields, the current frequency of your radio's VFO is displayed.
 
-![main vfo control](https://github.com/ftl/hellocontest/assets/340928/80bfddf7-ea36-4508-8a33-217e2a04046f)
+![main vfo control](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_vfo.png)
 
 You can also switch the band and the mode.
 
@@ -63,7 +70,7 @@ Below the last macro, you can change the CW speed. This value is also stored in 
 
 The main window's bottom line shows indicators for the availability of external systems and [databases](https://github.com/ftl/hellocontest/wiki/External-Databases) that are used by Hello Contest. Each indicator is grayed out, if the corresponding system or database is currently not available.
 
-![main status](https://github.com/ftl/hellocontest/assets/340928/5decd9dc-b90a-42de-a341-595ca2175dfc)
+![main status](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_status_bar.png)
 
 | Indicator | Meaning |
 |-|-|
