@@ -1,5 +1,7 @@
-#DEPRECATED
+# DEPRECATED
 This window is not available anymore, the information is now shown in the [main window](https://github.com/ftl/hellocontest/wiki/Main-Window).
+
+***
 
 The Callsign Information window shows additional information about the currently entered callsign, using the external databases.
 
