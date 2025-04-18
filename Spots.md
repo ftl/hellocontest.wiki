@@ -23,9 +23,14 @@ On each band button there are indicators for the number of the currently spotted
 
 # Frequency Indicator
 
-The font size of the frequency increases when the currenty VFO frequency gets close to a specific list entry. When the VFO is exactly tuned on a spotted stations, the entry's frequency is rendered bold.
+The first column of the spot list uses the following indicators to highlight some special entries:
 
-![spots frequency](https://github.com/ftl/hellocontest/assets/340928/d729c8fe-be79-4f71-8395-342d2b2a59ac)
+| Indicator | Meaning |
+| --- | --- |
+| H | spot with the highest value, tune to this spot with `Ctrl+Shift+N` |
+| > | currently selected spot |
+| `|` | spots within proximity of the current frequency |
+| N | spot closest to but within proximity to the current frequency, tune to this spot with `Ctrl+N` |
 
 # Spot Colors
 
