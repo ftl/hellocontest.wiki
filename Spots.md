@@ -29,7 +29,7 @@ The first column of the spot list uses the following indicators to highlight som
 | --- | --- |
 | H | spot with the highest value, tune to this spot with `Ctrl+Shift+N` |
 | > | currently selected spot |
-| `|` | spots within proximity of the current frequency |
+| &#124; | spots within proximity of the current frequency |
 | N | spot closest to but within proximity to the current frequency, tune to this spot with `Ctrl+N` |
 
 # Spot Colors
