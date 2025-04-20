@@ -10,8 +10,6 @@ Hello Contest's main window contains everything you need to work through the con
 
 # QSO Input
 
-![main qso input](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_entry.png)
-
 - Use the Space key to move between the input fields (except the fields for your own exchange).
 - Use the Enter key to log a new QSO with the current content of the input fields.
 - Double-press the Esc key to clear the input fields for "their" data without logging a new QSO. The cursor is set into the callsign field.
@@ -20,6 +18,8 @@ Hello Contest's main window contains everything you need to work through the con
 - If a required input field is empty, the cursor is set into this field, and an error message is shown below the input fields, describing the problem.
 
 ## Using Predicted Information
+
+![main qso input](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_entry.png)
 
 If a callsign or an exchange value can be predicted, this information is shown in the line above the entry fields:
 
