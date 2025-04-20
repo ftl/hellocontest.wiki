@@ -42,7 +42,7 @@ You can copy one of the matches by pressing `Alt` plus the number in parenthesis
 
 ## Using Placeholders
 
-You can enter a `.` as a placeholder in the callsign field instead of a character, in case you had problems copying this character. To return to this placeholder using `Ctrl+Space` at a later time to enter the correct character.
+You can enter a `.` as a placeholder in the callsign field instead of a character, in case you had problems copying this character. To return to this placeholder using `Ctrl+Space` at a later time to enter the correct character, even when you are in a different entry field.
 
 ## Editing a QSO
 
