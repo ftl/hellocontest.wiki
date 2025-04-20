@@ -34,7 +34,15 @@ When entering a callsign, the main window shows the best matching callsigns from
 
 ![super check partial matches](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_supercheck.png)
 
-The differences to the entered callsign are marked with underscores (single for a different character, double for a character that sound similar in CW). You can copy one of the matches by pressing `Alt` plus the number in parenthesis in front of the callsign. For example press `Alt+2` to copy `AA3D` into the callsign entry field.
+The differences to the entered callsign are marked with underscores:
+- a single underscore for a different character (e.g. 9A3B)
+- a double underscore for a character that sounds similar in CW (e.g. AA3D) 
+
+You can copy one of the matches by pressing `Alt` plus the number in parenthesis in front of the callsign. For example press `Alt+2` to copy `AA3D` into the callsign entry field.
+
+## Using Placeholders
+
+You can enter a `.` as a placeholder in the callsign field instead of a character, in case you had problems copying this character. To return to this placeholder using `Ctrl+Space` at a later time to enter the correct character.
 
 ## Editing a QSO
 
