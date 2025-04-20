@@ -19,11 +19,22 @@ Hello Contest's main window contains everything you need to work through the con
 - When a new QSO was logged, the input fields for "their" data will be cleared and the cursor is set into the callsign field.
 - If a required input field is empty, the cursor is set into this field, and an error message is shown below the input fields, describing the problem.
 
+## Using Predicted Information
+
 If a callsign or an exchange value can be predicted, this information is shown in the line above the entry fields:
+
 - (1) Shows the best matching callsign, based on the call history and supercheck databases, or the callsign on the current frequency, based on the spot list. Use `Alt+Enter` to copy this callsign into the callsign entry field.
 - (2) Shows the predicted exchange values, based on the call history database and previous contacts in this contest. When you leave the callsign entry field using the `Tab`or `Space` key, the predicted exchange values are copied into the corresponding entry fields, if those are empty.
 - (3) Shows the value of a contact with the entered callsign, based on the contest scoring rules and the previous QSOs.
 - (4) The line below the entry fields shows additional information about the entered callsign, based on the call history database and the DXCC country list.
+
+## Super Check Partial
+
+When entering a callsign, the main window shows the best matching callsigns from the [super check partial database](https://supercheckpartial.com/). 
+
+![super check partial matches](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_supercheck.png)
+
+The differences to the entered callsign are marked with underscores (single for a different character, double for a character that sound similar in CW). You can copy one of the matches by pressing `Alt` plus the number in parenthesis in front of the callsign. For example press `Alt+2` to copy `AA3D` into the callsign entry field.
 
 ## Editing a QSO
 
