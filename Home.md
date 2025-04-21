@@ -2,17 +2,17 @@ Hello Contest is a simple logging application for ham radio contests for Linux. 
 
 # Features
 
-* Calculate points, multis, and score per band and in total. The calculation is done using the [conval](https://github.com/ftl/conval) library. You can select the contest definition in the settings dialog (File > Settings).
+* Enter your contacts simple and fast using the keyboard.
 * Show the current rate of QSOs, points, and multis in a comprehensive graphic.
-* Show the course of points and multis over time per band.
+* Calculate your points, multis, and score both per band and overall. The calculation is done using the [conval](https://github.com/ftl/conval) library. You can select the contest definition in the settings dialog (File > Settings).
+* Export the logbook as [Cabrillo](https://wwrof.org/cabrillo/), [ADIF](http://adif.org), CSV, or call history file.
 * Get additional information about the entered callsign from the [DXCC](http://www.country-files.com) and [super check partial](http://supercheckpartial.com) databases, or a call history file.
 * Use a call history file from a former contest to predict the exchange for the currently entered callsign.
-* Connect to a dx cluster or a local CW skimmer and show the spotted stations in a spot list.
-* Forward the spots to the spectrum view of your radio, if it supports the [TCI protocol](https://github.com/maksimus1210/TCI).
+* Use a dx cluster or a local CW skimmer and show the spotted stations in a spot list.
 * Define different CW macros for the running and the search&pounce working mode.
-* Connect to your transceiver through the [Hamlib network protocol](https://github.com/Hamlib/Hamlib) or the [TCI protocol](https://github.com/maksimus1210/TCI) to keep the band and mode information in sync.
-* Use the [Hamlib daemon](https://github.com/Hamlib/Hamlib), the [TCI protocol](https://github.com/maksimus1210/TCI), or the [cwdaemon](https://github.com/acerion/cwdaemon) to transmit CW macros.
-* Export the logbook as [Cabrillo](https://wwrof.org/cabrillo/), [ADIF](http://adif.org), CSV, or call history.
+* Connect to your transceiver through the [Hamlib network protocol](https://github.com/Hamlib/Hamlib) to keep the band and mode information in sync.
+* Use the [Hamlib daemon](https://github.com/Hamlib/Hamlib) or the [cwdaemon](https://github.com/acerion/cwdaemon) to transmit CW macros.
+* Show the currently worked station on [F5UII's HamDXMap](https://dxmap.f5uii.net/).
 
 # Ideas for the Future
 
