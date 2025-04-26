@@ -79,13 +79,17 @@ You can also switch the band and the mode.
 
 # CW Macros
 
-Below the input fields, you see buttons for sending the CW macros. Their content depends on the currently selected working mode: "search&pounce" (s&p) or run. The working mode is selected with the radio buttons above the macro buttons.
+Below the input fields, you see buttons for sending the CW macros (2). Their content depends on the currently selected working mode: "search&pounce" (s&p) or run. The working mode can be selected with the radio buttons above the macro buttons (1).
 
-To change the macro contents, click on the `Macros...` button. It opens a dialog to configure all macros. For more details about the supported placeholders in CW macros and the configuration of presets, please have a look at [Configuration, Keyer Presets](https://github.com/ftl/hellocontest/wiki/Configuration#keyer-presets).
+![CW macro buttons](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_macros.png)
+
+To change the macro contents, click on the `Macros...` button (3). It opens a dialog to configure all macros. For more details about the supported placeholders in CW macros and the configuration of presets, please have a look at [Configuration, Keyer Presets](https://github.com/ftl/hellocontest/wiki/Configuration#keyer-presets).
+
+![CW macro settings](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/macros_dialog.png)
 
 If you change the CW macros, those changes are automatically saved in the contest log file. After a restart of *Hello Contest*, those settings are still effective. Your changes have no effect on the default macro settings defined in the configuration file. This way, you can adapt your macros on the fly during the contest, and keep your presets untouched in the configuration file.
 
-Below the macro buttons, you can change the CW speed. This value is also stored in the contest log, your changes have no effect on the configuration file.
+Below the macro buttons, you can change the CW speed (4). This value is also stored in the contest log so that it survives a restart, your changes have no effect on the default value defined in the configuration file.
 
 # Status of External Systems and Databases
 
