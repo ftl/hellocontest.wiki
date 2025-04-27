@@ -77,9 +77,11 @@ Between the QSO list and the input fields, the current frequency of your radio's
 
 You can also switch the band and the mode.
 
+The `XIT` checkbox enables the automatic control of the XIT function of your Radio by *Hello Contest*. When this box is checked, *Hello Contest* automatically enables the XIT function while in *Search & Pounce* working mode. This can help your signal to stick out of a pile-up. The actual transmit frequency offset must be dialed in using the actual controls of your radio.
+
 # CW Macros
 
-Below the input fields, you see buttons for sending the CW macros (2). Their content depends on the currently selected working mode: "search&pounce" (s&p) or run. The working mode can be selected with the radio buttons above the macro buttons (1).
+Below the input fields, you see buttons for sending the CW macros (2). Their content depends on the currently selected working mode: "Search& Pounce" (s&p) or "Run". The working mode can be selected with the radio buttons above the macro buttons (1).
 
 ![CW macro buttons](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_macros.png)
 
