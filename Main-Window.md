@@ -93,6 +93,14 @@ If you change the CW macros, those changes are automatically saved in the contes
 
 Below the macro buttons, you can change the CW speed (4). This value is also stored in the contest log so that it survives a restart, your changes have no effect on the default value defined in the configuration file.
 
+## CQ Parrot
+
+Hello Contest provides a CQ parrot function. It is activated using the shortcut `Ctrl+F1`. When activated:
+- the workmode is switched to *Run*
+- the keyer continuously repeats the first CW macro using the configured *Parrot Interval* setting
+
+The parrot stops either when text is entered into the callsign field, or when the keyer is stopped using the `Esc` key.
+
 # Status of External Systems and Databases
 
 The main window's bottom line shows indicators for the availability of external systems and [databases](https://github.com/ftl/hellocontest/wiki/External-Databases) that are used by Hello Contest. Each indicator is grayed out, if the corresponding system or database is currently not available.
