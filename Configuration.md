@@ -135,10 +135,28 @@ The following placeholders can be used:
 | MyNumber | my QSO number, using t for 0 and n for 9 |
 | MyXchange | all configured exchange fields concatenated, except report and number |
 | MyExchange | all configured exchange fields concatenated, including report and number |
-| MyExchange_n_ | the n-th configured exchange field, as is (for example `MyExchange1`)|
-| MyExchange_n_Number | the n-th configured exchange field as number, using t for 0 and n for 9 (for example `MyExchange1Number`)|
+| MyExchanges | all exchange fields as an array, use this placeholder to use functions on a certain exchange field (see below) |
 | TheirCall | their callsign |
 
+## Formatting Output
+
+Hello Contest provides fine grained control over the formatting of a certain exchange value in CW macros.
+
+Example:
+`{{index .MyExchanges 1 | pad 3 | cut}}` inserts the value of the **second** exchange field, pads it with three leading zeros and cuts the digits 0 and 9.
+
+You can use the following functions to format the output.
+
+| Function | Description | Example |
+|-|-|-|
+| index | access a certain exchange value, zero based, use in conjunction with `.MyExchanges` | `index .MyExchanges 1` |
+| cut | cut the digits 0 and 9 in CW | `cut .MyReport` |
+| cutOnly n1 n2... | cut the given digits, for example `cutOnly 1 2 3` will cut the digits 1, 2, and 3 | `cutOnly 1 2 3 .MyNumber` |
+| pad length | pad the output with leading zeros to the given length | `pad 3` |
+
+You can concatenate several functions using the pipe (`|`) character, as shown in the first example above.
+
+Hello Contest uses the Golang template library. You can find more details about the underlying technology [here](https://pkg.go.dev/text/template).
 
 # Spot Liftime
 
