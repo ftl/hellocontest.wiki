@@ -1,6 +1,6 @@
 The Score window shows the scoring information both in a graphical representation and in a table with some added statistical data.
 
-![score raw](https://github.com/ftl/hellocontest/assets/340928/5c0b8b44-6421-43a2-9f76-8777c5c3834d)
+![score window](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/score_window_filled.png)
 
 # Score Graph
 
