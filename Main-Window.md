@@ -71,11 +71,35 @@ The callsign field also accepts some commands. Just enter the command and hit th
 | 2x Esc | Clear all QSO fields. |
 | Ctrl+P | Replace the currently entered exchange values with the predicted exchange. |
 
+# VFO Control
+
+Between the QSO list and the input fields, the current frequency of your radio's VFO is displayed.
+
+![main vfo control](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_vfo.png)
+
+You can also switch the band and the mode.
+
+The `XIT` checkbox enables the automatic control of the XIT function of your Radio by *Hello Contest*. When this box is checked, *Hello Contest* automatically enables the XIT function while in *Search & Pounce* working mode. This can help your signal to stick out of a pile-up. The actual transmit frequency offset must be dialed in using the actual controls of your radio.
+
+# CW Macros
+
+Below the input fields, you see buttons for sending the CW macros (2). Their content depends on the currently selected working mode: "Search& Pounce" (s&p) or "Run". The working mode can be selected with the radio buttons above the macro buttons (1).
+
+![CW macro buttons](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_macros.png)
+
+To change the macro contents, click on the `Macros...` button (3). It opens a dialog to configure all macros. For more details about the supported placeholders in CW macros and the configuration of presets, please have a look at [Configuration, Keyer Presets](https://github.com/ftl/hellocontest/wiki/Configuration#keyer-presets).
+
+![CW macro settings](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/macros_dialog.png)
+
+If you change the CW macros, those changes are automatically saved in the contest log file. After a restart of *Hello Contest*, those settings are still effective. Your changes have no effect on the default macro settings defined in the configuration file. This way, you can adapt your macros on the fly during the contest, and keep your presets untouched in the configuration file.
+
+Below the macro buttons, you can change the CW speed (4). This value is also stored in the contest log so that it survives a restart, your changes have no effect on the default value defined in the configuration file.
+
 ## Enter Sends Message (aka. ESM)
 
 This alternative input method is known from other contest logger and also supported by Hello Contest. When activated, the `Enter` key will trigger the transmission of the message best matching the current state of the QSO. If all required information is entered, pressing the `Enter` key will also log the QSO. This allows to enter a QSO with less key strokes and function key acrobatics.
 
-To prevent any mistakes or surprises, the text that will be transmitted when hitting the `Enter` key is always shown in the "ESM" line above the keyer buttons. The checkbox at the beginning of this line enables or disables the "ESM" input method (you can press `Ctrl-Shift-M` alternatively).
+To prevent any mistakes or surprises, the text that will be transmitted when hitting the `Enter` key is always shown in the "ESM" line above the keyer buttons ( (5) in the screenshot above). The checkbox at the beginning of this line enables or disables the "ESM" input method (you can press `Ctrl-Shift-M` alternatively).
 
 ### ESM in search&pounce mode
 
@@ -109,30 +133,6 @@ In case the answering station wants you to repeat the exchange, you can either h
 | Callsign | callsign is valid | F2 message |
 | Exchange | exchange is invalid | "nr?" |
 | Exchange | exchange is valid | F3 message |
-
-# VFO Control
-
-Between the QSO list and the input fields, the current frequency of your radio's VFO is displayed.
-
-![main vfo control](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_vfo.png)
-
-You can also switch the band and the mode.
-
-The `XIT` checkbox enables the automatic control of the XIT function of your Radio by *Hello Contest*. When this box is checked, *Hello Contest* automatically enables the XIT function while in *Search & Pounce* working mode. This can help your signal to stick out of a pile-up. The actual transmit frequency offset must be dialed in using the actual controls of your radio.
-
-# CW Macros
-
-Below the input fields, you see buttons for sending the CW macros (2). Their content depends on the currently selected working mode: "Search& Pounce" (s&p) or "Run". The working mode can be selected with the radio buttons above the macro buttons (1).
-
-![CW macro buttons](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_macros.png)
-
-To change the macro contents, click on the `Macros...` button (3). It opens a dialog to configure all macros. For more details about the supported placeholders in CW macros and the configuration of presets, please have a look at [Configuration, Keyer Presets](https://github.com/ftl/hellocontest/wiki/Configuration#keyer-presets).
-
-![CW macro settings](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/macros_dialog.png)
-
-If you change the CW macros, those changes are automatically saved in the contest log file. After a restart of *Hello Contest*, those settings are still effective. Your changes have no effect on the default macro settings defined in the configuration file. This way, you can adapt your macros on the fly during the contest, and keep your presets untouched in the configuration file.
-
-Below the macro buttons, you can change the CW speed (4). This value is also stored in the contest log so that it survives a restart, your changes have no effect on the default value defined in the configuration file.
 
 ## CQ Parrot
 
