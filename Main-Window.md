@@ -62,12 +62,53 @@ The callsign field also accepts some commands. Just enter the command and hit th
 | Shortcut | Function |
 |-|-|
 | Alt+1 .. Alt+9 | Select the proposed callsign with the corresponding indicator number in parentheses. |
+| Alt+Enter | Select the proposed best matching callsign (shown above the callsign entry field). |
 | Space | Go to the next entry field. |
 | Ctrl+Space | Go to the next `.`-placeholder in the callsign field. |
 | ? | Send "<callsign>?" (when in the callsign field) or "nr?" (in any other exchange field). |
+| = | Repeat the last CW transmission. |
 | Esc | Stop transmitting CW. |
 | 2x Esc | Clear all QSO fields. |
 | Ctrl+P | Replace the currently entered exchange values with the predicted exchange. |
+
+## Enter Sends Message (aka. ESM)
+
+This alternative input method is known from other contest logger and also supported by Hello Contest. When activated, the `Enter` key will trigger the transmission of the message best matching the current state of the QSO. If all required information is entered, pressing the `Enter` key will also log the QSO. This allows to enter a QSO with less key strokes and function key acrobatics.
+
+To prevent any mistakes or surprises, the text that will be transmitted when hitting the `Enter` key is always shown in the "ESM" line above the keyer buttons.
+
+### ESM in search&pounce mode
+
+**Example:**
+- Step 1: you enter the callsign of the calling station and hit `Enter` -> your callsign (aka. the F1 message) is transmitted.
+- Step 2: the calling station answers with your report -> you press `Space` to move into the exchange entry field(s), enter the exchange and hit `Enter´ -> your exchange (aka. the F2 message) is transmitted, the QSO is logged.
+
+In case the calling station wants you to repeat the exchange after the QSO was logged, just hit the `=` key to repeat the last CW transmission.
+
+| Active Field | Condition | ESM message |
+| --- | --- | --- |
+| Callsign | field is empty | "?" |
+| Callsign | callsign is invalid | "?" |
+| Callsign | callsign is valid | F1 message |
+| Exchange | exchange is invalid | "nr?" |
+| Exchange | exchange is valid | F2 message |
+
+### ESM in run mode
+
+**Example:**
+- Step 1: you hit `Enter` while the cursor is in the empty callsign entry field -> your CQ message (aka. the F1 message) is transmitted.
+- Step 2: you enter the callsign of the answering station and hit `Enter` -> your report (aka. the F2 message) is transmitted.
+- Step 3: you hit `Space` to move forward into the exchange entry field(s), enter the received exchange, and hit `Enter´ -> your closing message (aka. the F3 message) is transmitted and the QSO is logged.
+
+In case the answering station wants you to repeat the exchange, you can either hit `Enter` while still in the callsign field, or use the `=` key to repeat the last CW transmission.
+
+| Active Field | Condition | ESM message |
+| --- | --- | --- |
+| Callsign | field is empty | F1 message |
+| Callsign | callsign is invalid | "<partial callsign>?" |
+| Callsign | callsign is valid | F2 message |
+| Exchange | exchange is invalid | "nr?" |
+| Exchange | exchange is valid | F3 message |
 
 # VFO Control
 
