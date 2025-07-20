@@ -63,6 +63,7 @@ The callsign field also accepts some commands. Just enter the command and hit th
 |-|-|
 | Alt+1 .. Alt+9 | Select the proposed callsign with the corresponding indicator number in parentheses. |
 | Alt+Enter | Select the proposed best matching callsign (shown above the callsign entry field). |
+| Ctrl+Enter | Log the QSO without sending the message (in ESM). |
 | Space | Go to the next entry field. |
 | Ctrl+Space | Go to the next `.`-placeholder in the callsign field. |
 | ? | Send "<callsign>?" (when in the callsign field) or "nr?" (in any other exchange field). |
