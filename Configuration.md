@@ -158,6 +158,10 @@ You can concatenate several functions using the pipe (`|`) character, as shown i
 
 Hello Contest uses the Golang template library. You can find more details about the underlying technology [here](https://pkg.go.dev/text/template).
 
+## Automatic Preset Selection
+
+If you use a [Cabrillo name](https://www.contestcalendar.com/cabnames.php) as preset name, this preset will automatically be selected when you create a new contest log for the corresponding contest.
+
 # Spot Liftime
 
 The default lifetime of a spot. If there are no new spots for a station for this period, the spot is removed from the spot list.
