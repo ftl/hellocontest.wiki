@@ -4,8 +4,8 @@ Hello Contest allows to log sent and received QTCs. To enable this feature, chec
 
 When QTCs are enabled, 
 - you see a list of all sent and received QTCs in the main window below the logged QSOs,
-- you can open the [Send QTCs](#sending_qtcs) dialog using the `F5` function key, or *Edit > Send QTCs* in the main menu,
-- you can open the [Receive QTCs](#receiving_qtcs) dialog using the `F6` function key, or *Edit > Receive QTCs* in the main menu,
+- you can open the [Send QTCs](#sending-qtcs) dialog using the `F5` function key, or *Edit > Send QTCs* in the main menu,
+- you can open the [Receive QTCs](#receiving-qtcs) dialog using the `F6` function key, or *Edit > Receive QTCs* in the main menu,
 - the score table shows the logged QTCs per band in a separate column,
 - the spots table shows the sent and received QTCs of a station in a separate column,
 - the logged QTCs are exported in the Cabrillo format.
