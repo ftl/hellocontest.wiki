@@ -6,6 +6,7 @@ Hello Contest is a simple logging application for ham radio contests for Linux. 
 * Use the popular ["enter sends message"](https://github.com/ftl/hellocontest/wiki/Main-Window#enter-sends-message-aka-esm) method to enter your contacts.
 * Show the current rate of QSOs, points, and multis in a [comprehensive graphic](https://github.com/ftl/hellocontest/wiki/QSO-Rate).
 * Calculate your points, multis, and [score](https://github.com/ftl/hellocontest/wiki/Score) both per band and overall. The calculation is done using the [conval](https://github.com/ftl/conval) library. You can select the contest definition in the [settings dialog](https://github.com/ftl/hellocontest/wiki/Contest-Settings) (File > Settings).
+* Send and receive QTCs (for example in the [Worked All Europe DX Contest](https://www.waedc.de/)).
 * Export the logbook as [Cabrillo](https://wwrof.org/cabrillo/), [ADIF](http://adif.org), CSV, or call history file.
 * Get additional information about the entered callsign from the [DXCC](http://www.country-files.com) and [super check partial](http://supercheckpartial.com) databases, or a call history file.
 * Use a call history file from a former contest to predict the exchange for the currently entered callsign.
@@ -20,7 +21,6 @@ Hello Contest is a simple logging application for ham radio contests for Linux. 
 * Bandscope to visualize spots in the frequency spectrum
 * Improve the spot list to focus on the relevant spots
 * Proper support for SSB, RTTY and other digital modes
-* Support for QTCs
 * SO2R
 * Real-time score submission to https://www.3830scores.com, http://contest.run, or https://contestonlinescore.com
 
