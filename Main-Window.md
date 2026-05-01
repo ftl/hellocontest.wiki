@@ -34,11 +34,12 @@ When entering a callsign, the main window shows the best matching callsigns from
 
 ![super check partial matches](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_supercheck.png)
 
-The differences to the entered callsign are marked with underscores:
-- a single underscore for a different character (e.g. 9A3B)
-- a double underscore for a character that sounds similar in CW (e.g. AA3D) 
+The differences to the entered callsign are marked with different formatting:
+- _italic_ for an additional character (e.g. AA3OB)
+- underlined for a different character at a given position (e.g. 9A3B)
+- bold for a character that sounds similar in CW (e.g. AA3D) 
 
-You can copy one of the matches by pressing `Alt` plus the number in parenthesis in front of the callsign. For example press `Alt+2` to copy `AA3D` into the callsign entry field.
+You can copy one of the matches by pressing `Alt` plus the number in parenthesis in front of the callsign. For example press `Alt+2` to copy `AA3OB` into the callsign entry field.
 
 ## Using Placeholders
 
