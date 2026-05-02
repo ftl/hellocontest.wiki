@@ -206,7 +206,7 @@ Hello Contest distinguishes between different types of spot sources, where each 
 
 # Keybindings
 
-You can configure the keybindings of all actions.
+You can configure the keybindings of all actions and override their default shortcut. You only need to include the actions that you want to modify.
 
 ```
 "keybindings": {
