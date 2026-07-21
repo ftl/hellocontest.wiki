@@ -99,7 +99,7 @@ Below the macro buttons, you can change the CW speed (5). This value is also sto
 
 ## Enter Sends Message (aka. ESM)
 
-This alternative input method is known from other contest logger and also supported by Hello Contest. When activated, the `Enter` key will trigger the transmission of the message best matching the current state of the QSO. If all required information is entered, pressing the `Enter` key will also log the QSO. This allows to enter a QSO with less key strokes and function key acrobatics.
+This alternative input method is known from other contest loggers and also supported by Hello Contest. When activated, the `Enter` key will trigger the transmission of the message best matching the current state of the QSO. If all required information is entered, pressing the `Enter` key will also log the QSO. This allows to enter a QSO with less key strokes and function key acrobatics.
 
 To prevent any mistakes or surprises, the text that will be transmitted when hitting the `Enter` key is always shown in the "ESM" line above the keyer buttons ( (2) in the screenshot above). The checkbox at the beginning of this line enables or disables the "ESM" input method (you can press `Ctrl-Shift-M` alternatively).
 
