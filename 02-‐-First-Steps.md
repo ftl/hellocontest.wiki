@@ -18,7 +18,7 @@ This opens a dialog that lets you select a contest definition and enter a name f
 
 ![New Contest Dialog](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/new_cwt.png)
 
-When closing this dialog with the "New" button, a file selection dialog shows up that lets you select where you want to store the contest log file. The contest name is also proposed as filename, but you may change the filename to your liking.
+When closing this dialog with the "Create New Contest" button, a file selection dialog shows up that lets you select where you want to store the contest log file. The contest name is also proposed as filename, but you may change the filename to your liking.
 
 As a last step, the [settings](https://github.com/ftl/hellocontest/wiki/Contest-Settings) dialog opens.
 
