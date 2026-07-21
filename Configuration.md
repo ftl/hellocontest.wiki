@@ -89,7 +89,7 @@ You can configure several keyer hardware. Currently only the type [`cwdaemon`](h
 
 These settings are used to initialize the keyer settings of a new contest. If you change the speed or the keyer macros later in the contest, those settings are persisted in the contest log file and used from then on for this contest.
 
-The `parrot_interval_seconds` setting defines the duration of a full interval of the CQ parrot, including the actual CQ message. For example if you set this value to 15, the CQ parrot start every 15 seconds.
+The `parrot_interval_seconds` setting defines the duration of a full interval of the CQ parrot, including the actual CQ message. For example if you set this value to 15, the CQ parrot starts every 15 seconds.
 
 ```
 "keyer_settings": {
