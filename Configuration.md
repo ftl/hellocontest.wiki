@@ -48,9 +48,15 @@ For TCI radios that can have multiple "TRX", you can select the trx to be used i
 ```
 "radios": [
 	{
-		"name": "Hamlib Radio",
+		"name": "Hamlib Radio (CW over CAT)",
 		"type": "hamlib",
 		"address": "localhost:4532",
+		"keyer": "radio"
+	},
+	{
+		"name": "Hamlib Radio (cwdaemon)",
+		"type": "hamlib",
+		"address": "localhost:4533",
 		"keyer": "local cwdaemon"
 	},
 	{
