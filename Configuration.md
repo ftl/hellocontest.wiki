@@ -101,7 +101,7 @@ The `parrot_interval_seconds` setting defines the duration of a full interval of
 
 # Keyer Presets
 
-Keyer presets are a named set of keyer macros for s&p and run working mode. Hello Contest currently supports four macros per working mode. You can select the active preset in the main window. If you make any changes to the macros in the main window, those changes are stored with the contest data.
+Keyer presets are a named set of keyer macros for s&p and run working mode. Hello Contest currently supports four macros per working mode. You can select the active preset in the [CW macros dialog](https://github.com/ftl/hellocontest/wiki/Main-Window#cw-macros). If you make any changes to the macros in this dialog, those changes are stored with the contest log file.
 
 ```
 "keyer_presets": [
@@ -147,7 +147,7 @@ You can use the following functions to format the output.
 | Function | Description | Example |
 |-|-|-|
 | index | access a certain exchange value, zero based, use in conjunction with `.MyExchanges` | `index .MyExchanges 1` |
-| cut | cut the digits 0 and 9 in CW | `cut .MyReport` |
+| cut | cut the digits 0 (=t) and 9 (=n) in CW | `cut .MyReport` |
 | cutOnly n1 n2... | cut the given digits, for example `cutOnly 1 2 3` will cut the digits 1, 2, and 3 | `cutOnly 1 2 3 .MyNumber` |
 | pad length | pad the output with leading zeros to the given length | `pad 3` |
 
