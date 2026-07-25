@@ -211,6 +211,23 @@ Hello Contest allows to connect with a locally opened instance of [F5UII's HamDX
 
 Be aware that this parameter takes an integer value greater than zero (not a string). If this parameter is not set, or is set to zero, the websocket endpoint will not be started.
 
+# Remote Interface
+
+Hello Contest can expose a small HTTP interface that lets other programs trigger
+actions and send CW text. This can be used to remote-control the application, e.g.
+from a foot switch, a stream deck, or a helper script.
+
+The remote server is configured using the `remote_server` field:
+
+```json
+"remote_server": {
+    "enabled": true,
+    "port": 8383
+}
+```
+
+For a detailed description see [Remote Interface](https://github.com/ftl/hellocontest/wiki/Remote-Interface)
+
 # Keybindings
 
 You can configure the keybindings of all actions and override their default shortcut. You only need to include the actions that you want to modify.
