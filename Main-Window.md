@@ -158,4 +158,5 @@ The main window's bottom line shows indicators for the availability of external 
 | SCP | Hello Contest has access to the latest [Super Check Partial](https://github.com/ftl/hellocontest/wiki/External-Databases#super-check-partial-database) database. |
 | CH | Hello Contest has access to the selected call history file ([Contest Settings, Call History](https://github.com/ftl/hellocontest/wiki/External-Databases#call-history-files)) |
 | Map | The websocket endpoint for HamDXMap is active. |
+| RMT | The [remote interface](https://github.com/ftl/hellocontest/wiki/Remote-Interface) is enabled. |
 
