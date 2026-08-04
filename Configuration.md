@@ -133,6 +133,7 @@ The following placeholders can be used:
 | MyXchange | all configured exchange fields concatenated, except report and number |
 | MyExchange | all configured exchange fields concatenated, including report and number |
 | MyExchanges | all exchange fields as an array, use this placeholder to use functions on a certain exchange field (see below) |
+| LastNumber | the QSO number of the last logged QSO, using t for 0 and n for 9 |
 | TheirCall | their callsign |
 
 ## Formatting Output
