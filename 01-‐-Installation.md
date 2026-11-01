@@ -1,3 +1,7 @@
+# Dependencies
+
+*Hello Contest* uses the VFO mode of Hamlib. For this to work properly, you either need to start `rigctld` using the `--vfo` flag, or install Hamlib version 4.6 or later.
+
 # AppImage
 
 1. Download the AppImage file from the [latest release](https://github.com/ftl/hellocontest/releases/latest/).
