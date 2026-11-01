@@ -1,6 +1,6 @@
 # Dependencies
 
-*Hello Contest* uses the VFO mode of Hamlib. For this to work properly, you either need to start `rigctld` using the `--vfo` flag, or install Hamlib version 4.6 or later.
+When using Hamlib to connect *Hello Contest* to your radio, you need to install Hamlib version 4.6 or later.
 
 # AppImage
 
