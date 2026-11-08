@@ -18,10 +18,10 @@ Hello Contest is a simple logging application for ham radio contests for Linux. 
 
 # Ideas for the Future
 
-* Bandscope to visualize spots in the frequency spectrum
-* Improve the spot list to focus on the relevant spots
-* Proper support for SSB, RTTY and other digital modes
+* Winkeyer support
 * SO2R
+* Proper support for RTTY and other digital modes
+* Bandscope to visualize spots in the frequency spectrum
 * Real-time score submission to https://www.3830scores.com, http://contest.run, or https://contestonlinescore.com
 
 # Where to go from here?
