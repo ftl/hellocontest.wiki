@@ -1,12 +1,29 @@
-Hello Contest's main window contains everything you need to work through the contest:
+*Hello Contest*'s main window contains everything you need to work through the contest:
 
-- a list with all logged QSOs
-- control over your radio's VFO
+- controls for your radio's VFO
 - input fields for QSO data
-- macros for the CW keyer
+- macro buttons for the CW keyer
 - status indicators for all integrated external systems and databases
 
-![main raw](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_filled.png)
+<!-- screenshot: main window with a single-VFO radio in s&p mode, with a CWT contest log open, without any open view -->
+![main basic](./screenshots/main_window_basic.png)
+
+Around the main window's central area you can place several views that provide additional information, for example about the contest:
+
+| View | Purpose |
+| --- | --- |
+| Band Matrix | A per band overview of spotted stations, possible points, and multipliers. |
+| Clock | The current wall clock time in UTC. |
+| QSOs | A list of all worked stations in this contest. |
+| [QTCs](https://github.com/ftl/hellocontest/wiki/QTCs) | A list of all submitted QTCs in this contest, if applicable. |
+| [Rate](https://github.com/ftl/hellocontest/wiki/QSO-Rate) | A visual representation of the current rate of QSOs vs. points vs. multipliers. |
+| [Score Graph](https://github.com/ftl/hellocontest/wiki/Score#score-graph) | A visual representation of the worked points and multipliers over time in this contest. |
+| [Score Table](https://github.com/ftl/hellocontest/wiki/Score#score-table) | A per band summary of the worked points and multipliers in this contest. |
+
+Use the Window menu to add any view to the main window.
+
+<!-- screenshot: main window with the QSOs, Rate, Score Table and Score Graph views open, filled with demo data -->
+![main raw](./screenshots/main_window_filled.png)
 
 # QSO Input
 
@@ -19,7 +36,8 @@ Hello Contest's main window contains everything you need to work through the con
 
 ## Using Predicted Information
 
-![main qso input](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_entry.png)
+<!-- screenshot: VFO area of the active VFO 1 with a callsign entered, supercheck, callinfo, and predicted exchange is visible, numbers 1-4 mark the areas described in the list below -->
+![main qso input](./screenshots/main_window_entry.png)
 
 If a callsign or an exchange value can be predicted, this information is shown in the line above the entry fields:
 
@@ -32,7 +50,8 @@ If a callsign or an exchange value can be predicted, this information is shown i
 
 When entering a callsign, the main window shows the best matching callsigns from the [super check partial database](https://supercheckpartial.com/). 
 
-![super check partial matches](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_supercheck.png)
+<!-- screenshot: supercheck partial line for the callsign AA3B that contains also the callsigns AA3OB, 9A3B, and AA3D described in the list below -->
+![super check partial matches](./screenshots/main_window_supercheck.png)
 
 The differences to the entered callsign are marked with different formatting:
 - _italic_ for an additional character (e.g. AA3OB)
@@ -47,7 +66,7 @@ You can enter a `.` as a placeholder in the callsign field instead of a characte
 
 ## Editing a QSO
 
-In Hello Contest you can also edit QSOs that were already logged. Just select the QSO in the list, or use Ctrl+L to edit the last QSO.
+In *Hello Contest* you can also edit QSOs that were already logged. Just select the QSO in the list, or use Ctrl+L to edit the last QSO.
 
 ## Commands in the Callsign Field
 
@@ -58,16 +77,22 @@ The callsign field also accepts some commands. Just enter the command and hit th
 | Frequency in kHz | 7021 | Tune the VFO to this frequency |
 | Band | 40m | Switch the VFO into this band |
 | @Callsign | @W1AW | Tune the VFO to the frequency where this station was spotted |
+| @cq | @cq | Tune the VFO to the frequency of the CQ marker |
+| @Number | @1 | Tune the VFO to the frequency of the marker with this number |
+| :Number | :1 | Mark the current frequency with this number. The marker also keeps the callsign and the exchange that you entered. |
+| :Text | :dupe | Mark the current frequency with this text |
 
 ## Keyboard Shortcuts in the QSO Fields
+
 | Shortcut | Function |
 |-|-|
-| Alt+1 .. Alt+9 | Select the proposed callsign with the corresponding indicator number in parentheses. |
+| Alt+1 .. Alt+9 | Select the proposed callsign with the corresponding number. Only the first nine proposals have a number. |
 | Alt+Enter | Select the proposed best matching callsign (shown above the callsign entry field). |
 | Ctrl+Enter | Log the QSO without sending the message (in ESM). |
-| Space | Go to the next entry field. |
+| Tab | Go to the next entry field, also the report field. |
+| Space | Go to the next entry field. The report field is skipped. |
 | Ctrl+Space | Go to the next `.`-placeholder in the callsign field. |
-| ? | Send "<callsign>?" (when in the callsign field) or "nr?" (in any other exchange field). |
+| ? | Send the entered partial callsign (when in the callsign field) or "nr?" (in any other exchange field). When the callsign field is empty, send "?". |
 | = | Repeat the last CW transmission. |
 | Esc | Stop transmitting CW. |
 | 2x Esc | Clear all QSO fields. |
@@ -75,23 +100,26 @@ The callsign field also accepts some commands. Just enter the command and hit th
 
 # VFO Control
 
-Between the QSO list and the input fields, the current frequency of your radio's VFO is displayed.
+Above the QSO input fields, the current frequency of your radio's VFO is displayed.
 
-![main vfo control](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_vfo.png)
+<!-- screenshot: VFO control area of the active VFO 1 -->
+![main vfo control](./screenshots/main_window_vfo.png)
 
 You can also switch the band and the mode.
 
-The `XIT` checkbox enables the automatic control of the XIT function of your Radio by *Hello Contest*. When this box is checked, *Hello Contest* automatically enables the XIT function while in *Search & Pounce* working mode. This can help your signal to stick out of a pile-up. The actual transmit frequency offset must be dialed in using the actual controls of your radio.
+The `XIT` or `RIT` checkbox enables the automatic control of the XIT/RIT function of your radio. When this box is checked, *Hello Contest* automatically enables the XIT function while in *Search & Pounce* working mode, and RIT while in *Run* wokring mode. The actual transmit/receive frequency offset must be dialed in using the actual controls of your radio.
 
 # CW Macros
 
 Below the input fields, you see buttons for sending the CW macros (3). Their content depends on the currently selected working mode: "Search& Pounce" (s&p) or "Run". The working mode can be selected with the radio buttons above the macro buttons (1).
 
-![CW macro buttons](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_macros.png)
+<!-- screenshot: the CW macros plus the ESM/workmode area, nubers 1-5 mark the areas described in the paragraph above and below -->
+![CW macro buttons](./screenshots/main_window_macros.png)
 
 To change the macro contents, click on the `Macros...` button (4). It opens a dialog to configure all macros. For more details about the supported placeholders in CW macros and the configuration of presets, please have a look at [Configuration, Keyer Presets](https://github.com/ftl/hellocontest/wiki/Configuration#keyer-presets).
 
-![CW macro settings](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/macros_dialog.png)
+<!-- screenshot: the macros dialog -->
+![CW macro settings](./screenshots/macros_dialog.png)
 
 If you change the CW macros, those changes are automatically saved in the contest log file. After a restart of *Hello Contest*, those settings are still effective. Your changes have no effect on the default macro settings defined in the configuration file. This way, you can adapt your macros on the fly during the contest, and keep your presets untouched in the configuration file.
 
@@ -99,7 +127,7 @@ Below the macro buttons, you can change the CW speed (5). This value is also sto
 
 ## Enter Sends Message (aka. ESM)
 
-This alternative input method is known from other contest loggers and also supported by Hello Contest. When activated, the `Enter` key will trigger the transmission of the message best matching the current state of the QSO. If all required information is entered, pressing the `Enter` key will also log the QSO. This allows to enter a QSO with less key strokes and function key acrobatics.
+This alternative input method is known from other contest loggers and also supported by *Hello Contest*. When activated, the `Enter` key will trigger the transmission of the message best matching the current state of the QSO. If all required information is entered, pressing the `Enter` key will also log the QSO. This allows to enter a QSO with less key strokes and function key acrobatics.
 
 To prevent any mistakes or surprises, the text that will be transmitted when hitting the `Enter` key is always shown in the "ESM" line above the keyer buttons ( (2) in the screenshot above). The checkbox at the beginning of this line enables or disables the "ESM" input method (you can press `Ctrl-Shift-M` alternatively).
 
@@ -138,7 +166,7 @@ In case the answering station wants you to repeat the exchange, you can either h
 
 ## CQ Parrot
 
-Hello Contest provides a CQ parrot function. It is activated using the shortcut `Ctrl+F1`. When activated:
+*Hello Contest* provides a CQ parrot function. It is activated using the shortcut `Ctrl+F1`. When activated:
 - the workmode is switched to *Run*
 - the keyer continuously repeats the first CW macro using the configured *Parrot Interval* setting
 
@@ -146,17 +174,17 @@ The parrot stops either when text is entered into the callsign field, or when th
 
 # Status of External Systems and Databases
 
-The main window's bottom line shows indicators for the availability of external systems and [databases](https://github.com/ftl/hellocontest/wiki/External-Databases) that are used by Hello Contest. Each indicator is grayed out, if the corresponding system or database is currently not available.
+The main window's bottom line shows indicators for the availability of external systems and [databases](https://github.com/ftl/hellocontest/wiki/External-Databases) that are used by *Hello Contest*. Each indicator is grayed out, if the corresponding system or database is currently not available.
 
-![main status](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/main_window_status_bar.png)
+<!-- screenshot: the status bar with all indicators visible -->
+![main status](./screenshots/main_window_status_bar.png)
 
 | Indicator | Meaning |
 |-|-|
-| Radio | Hello Contest can communicate with the selected radio. (Radio menu) |
-| CW | Hello Contest can communicate with the selected CW keyer. (Radio menu) |
-| DXCC | Hello Contest has access to the latest DXCC database ([cty.dat](https://github.com/ftl/hellocontest/wiki/External-Databases#amateur-radio-country-list)). |
-| SCP | Hello Contest has access to the latest [Super Check Partial](https://github.com/ftl/hellocontest/wiki/External-Databases#super-check-partial-database) database. |
-| CH | Hello Contest has access to the selected call history file ([Contest Settings, Call History](https://github.com/ftl/hellocontest/wiki/External-Databases#call-history-files)) |
+| Radio | *Hello Contest* can communicate with the selected radio. (Radio menu) |
+| CW | *Hello Contest* can communicate with the selected CW keyer. (Radio menu) |
+| DXCC | *Hello Contest* has access to the latest DXCC database ([cty.dat](https://github.com/ftl/hellocontest/wiki/External-Databases#amateur-radio-country-list)). |
+| SCP | *Hello Contest* has access to the latest [Super Check Partial](https://github.com/ftl/hellocontest/wiki/External-Databases#super-check-partial-database) database. |
+| CH | *Hello Contest* has access to the selected call history file ([Contest Settings, Call History](https://github.com/ftl/hellocontest/wiki/External-Databases#call-history-files)) |
 | Map | The websocket endpoint for HamDXMap is active. |
 | RMT | The [remote interface](https://github.com/ftl/hellocontest/wiki/Remote-Interface) is enabled. |
-
