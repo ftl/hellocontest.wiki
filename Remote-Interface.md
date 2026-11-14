@@ -1,4 +1,4 @@
-Hello Contest can expose a small HTTP interface that lets other programs trigger
+*Hello Contest* can expose a small HTTP interface that lets other programs trigger
 actions and send CW text. This can be used to remote-control the application, e.g.
 from a foot switch, a stream deck, or a helper script.
 

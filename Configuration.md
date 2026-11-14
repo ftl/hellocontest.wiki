@@ -1,10 +1,10 @@
 The configuration is stored in file `~/.config/hamradio/hellocontest.json`. It contains the defaults for [contest settings](Contest-Settings) and the configuration of hardware and connections to other systems (for example dx clusters). Everything that is related to a contest is stored within the contest log file (see [contest settings](Contest-Settings)).
 
-The file is loaded only once when Hello Contest is started. If you change it while Hello Contest is running, you need to restart the application to see the effects of your configuration changes.
+The file is loaded only once when *Hello Contest* is started. If you change it while *Hello Contest* is running, you need to restart the application to see the effects of your configuration changes.
 
-If the file is missing when Hello Contest is started, it is automatically created and filled with a default configuration.
+If the file is missing when *Hello Contest* is started, it is automatically created and filled with a default configuration.
 
-There is currently no way to change the configuration through the UI of Hello Contest, but you can open it in a text editor from the main menu (File > Open Configuration File...).
+There is currently no way to change the configuration through the UI of *Hello Contest*, but you can open it in a text editor from the main menu (File > Open Configuration File...).
 
 # Default Directory for Log Files
 
@@ -39,7 +39,7 @@ This station information is used when you reset the [contest settings](Contest-S
 
 # Radio Configuration
 
-You can configure several radios, the one that is actively used by Hello Contest is selected in the main menu (Radio > ...). Hello Contest can either use the "Hamlib NET rigctl" protocol (`"type": "hamlib"`) or the TCI protocol (`"type": "tci"`) to connect to the radio.
+You can configure several radios, the one that is actively used by *Hello Contest* is selected in the main menu (Radio > ...). *Hello Contest* can either use the "Hamlib NET rigctl" protocol (`"type": "hamlib"`) or the TCI protocol (`"type": "tci"`) to connect to the radio.
 
 For each radio, you can define which [keyer hardware](#keyer-hardware-configuration) is used for this radio. If the radio has a keyer that can be used over CAT, use `"keyer": "radio"`. Otherwise just use the name of the keyer hardware configuration.
 
@@ -101,7 +101,7 @@ The `parrot_interval_seconds` setting defines the duration of a full interval of
 
 # Keyer Presets
 
-Keyer presets are a named set of keyer macros for s&p and run working mode. Hello Contest currently supports four macros per working mode. You can select the active preset in the [CW macros dialog](Main-Window#cw-macros). If you make any changes to the macros in this dialog, those changes are stored with the contest log file.
+Keyer presets are a named set of keyer macros for s&p and run working mode. *Hello Contest* currently supports four macros per working mode. You can select the active preset in the [CW macros dialog](Main-Window#cw-macros). If you make any changes to the macros in this dialog, those changes are stored with the contest log file.
 
 ```
 "keyer_presets": [
@@ -138,7 +138,7 @@ The following placeholders can be used:
 
 ## Formatting Output
 
-Hello Contest provides fine grained control over the formatting of a certain exchange value in CW macros.
+*Hello Contest* provides fine grained control over the formatting of a certain exchange value in CW macros.
 
 Example:
 `{{index .MyExchanges 1 | pad 3 | cut}}` inserts the value of the **second** exchange field, pads it with three leading zeros and cuts the digits 0 and 9.
@@ -154,7 +154,7 @@ You can use the following functions to format the output.
 
 You can concatenate several functions using the pipe (`|`) character, as shown in the first example above.
 
-Hello Contest uses the Golang template library. You can find more details about the underlying technology [here](https://pkg.go.dev/text/template).
+*Hello Contest* uses the Golang template library. You can find more details about the underlying technology [here](https://pkg.go.dev/text/template).
 
 ## Automatic Preset Selection
 
@@ -174,7 +174,7 @@ You can configure several sources for spots which can be activated in the main m
 
 Spots can be filtered: `"filter": "continent"` accepts only spots from the same continent as the station's callsign, `"filter": "country"` accepts only from the same country.
 
-Hello Contest distinguishes between different types of spot sources, where each type has a certain degree of reliability and a color code assigned. When a spot is coming from multiple sources, the color of this spot is determined by its most reliable source.
+*Hello Contest* distinguishes between different types of spot sources, where each type has a certain degree of reliability and a color code assigned. When a spot is coming from multiple sources, the color of this spot is determined by its most reliable source.
 
 | Spot Type | Color | Description |
 |-|-|-|
@@ -204,7 +204,7 @@ Hello Contest distinguishes between different types of spot sources, where each 
 
 # Listening Port for HamDXMap
 
-Hello Contest allows to connect with a locally opened instance of [F5UII's HamDXMap](https://dxmap.f5uii.net/) to show the currently worked station on the map. To activate this feature, set the `ham_dx_map_port` setting and enter the same port number in HamDXMap.
+*Hello Contest* allows to connect with a locally opened instance of [F5UII's HamDXMap](https://dxmap.f5uii.net/) to show the currently worked station on the map. To activate this feature, set the `ham_dx_map_port` setting and enter the same port number in HamDXMap.
 
 ```
 "ham_dx_map_port": 17300
@@ -214,7 +214,7 @@ Be aware that this parameter takes an integer value greater than zero (not a str
 
 # Remote Interface
 
-Hello Contest can expose a small HTTP interface that lets other programs trigger
+*Hello Contest* can expose a small HTTP interface that lets other programs trigger
 actions and send CW text. This can be used to remote-control the application, e.g.
 from a foot switch, a stream deck, or a helper script.
 

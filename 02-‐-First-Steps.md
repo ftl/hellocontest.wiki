@@ -1,17 +1,17 @@
-# Start Hello Contest for the first time
-On the first start, Hello Contest uses the default configuration and creates an empty contest log named `current.log` in the current working directory. No contest definition is selected. To do anything useful, you must first adapt the configuration settings to your needs.
+# Start *Hello Contest* for the first time
+On the first start, *Hello Contest* uses the default configuration and creates an empty contest log named `current.log` in the current working directory. No contest definition is selected. To do anything useful, you must first adapt the configuration settings to your needs.
 
 # Edit the [configuration file](Configuration)
-Open the configuration file using "File > Open Configuration File..." in the main menu.
+Open the configuration file using *File > Open Configuration File...* in the main menu.
 <!-- screenshot (CWT): the file menu content, the "Open Configuration File..." item is highlighted -->
 ![Open Configuration File](./screenshots/menu_file_open_configuration_cwt.png)
 
 Edit the configuration to your needs, see [Configuration](Configuration) for a detailed description of all configuration settings.
 
-Restart Hello Contest to apply the changes in the configuration file.
+Restart *Hello Contest* to apply the changes in the configuration file.
 
 # Start a Contest
-To start a new contest, use the menu item "File > New" from the main menu.
+To start a new contest, use the menu item *File > New* from the main menu.
 
 <!-- screenshot (CWT): the file menu content, the "New" item is highlighted -->
 ![New Contest](./screenshots/menu_file_new_cwt.png)

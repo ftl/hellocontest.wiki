@@ -23,7 +23,7 @@ The QTCs table view lists all QTCs that were sent or received during the current
 
 As callsign of the recipient, the callsign of the last QSO is used by default. If you want to send QTCs to a different station, enter the callsign into the *Their Callsign* field of the main window before opening the *Send QTCs* dialog.
 
-To open the *Send QTCs* dialog, press the `F5` key or select *Edit > Send QTCs* in the main menu. Hello Contest automatically prepares a list of QTCs (max. 10) for sending.
+To open the *Send QTCs* dialog, press the `F5` key or select *Edit > Send QTCs* in the main menu. *Hello Contest* automatically prepares a list of QTCs (max. 10) for sending.
 
 <!-- screenshot (WAEDC): the QTC dialog in "send" mode filled with example data -->
 ![Send QTC Dialog](./screenshots/send_qtcs_waedc.png)

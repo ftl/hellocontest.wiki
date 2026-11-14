@@ -31,7 +31,7 @@ Use the Window menu to add any view to the main window.
 
 - Use the Space key to move between the input fields (except the fields for your own exchange).
 - Use the Enter key to log a new QSO with the current content of the input fields.
-- Double-press the Esc key to clear the input fields for "their" data without logging a new QSO. The cursor is set into the callsign field.
+- Double-press the `Esc` key to clear the input fields for "their" data without logging a new QSO. The cursor is set into the callsign field.
 - When moving out of the callsign field, all the empty exchange fields will be prefilled with the predicted exchange data. Simply change the input exchange field before logging the QSO, if the prediction was wrong.
 - When a new QSO was logged, the input fields for "their" data will be cleared and the cursor is set into the callsign field.
 - If a required input field is empty, the cursor is set into this field, and an error message is shown below the input fields, describing the problem.
@@ -68,7 +68,7 @@ You can enter a `.` as a placeholder in the callsign field instead of a characte
 
 ## Editing a QSO
 
-In *Hello Contest* you can also edit QSOs that were already logged. Just select the QSO in the list, or use Ctrl+L to edit the last QSO.
+In *Hello Contest* you can also edit QSOs that were already logged. Just select the QSO in the list, or use `Ctrl+L` to edit the last QSO.
 
 ## Commands in the Callsign Field
 
@@ -88,17 +88,17 @@ The callsign field also accepts some commands. Just enter the command and hit th
 
 | Shortcut | Function |
 |-|-|
-| Alt+1 .. Alt+9 | Select the proposed callsign with the corresponding number. Only the first nine proposals have a number. |
-| Alt+Enter | Select the proposed best matching callsign (shown above the callsign entry field). |
-| Ctrl+Enter | Log the QSO without sending the message (in ESM). |
-| Tab | Go to the next entry field, also the report field. |
-| Space | Go to the next entry field. The report field is skipped. |
-| Ctrl+Space | Go to the next `.`-placeholder in the callsign field. |
-| ? | Send the entered partial callsign (when in the callsign field) or "nr?" (in any other exchange field). When the callsign field is empty, send "?". |
-| = | Repeat the last CW transmission. |
-| Esc | Stop transmitting CW. |
-| 2x Esc | Clear all QSO fields. |
-| Ctrl+P | Replace the currently entered exchange values with the predicted exchange. |
+| `Alt+1` .. `Alt+9` | Select the proposed callsign with the corresponding number. Only the first nine proposals have a number. |
+| `Alt+Enter` | Select the proposed best matching callsign (shown above the callsign entry field). |
+| `Ctrl+Enter` | Log the QSO without sending the message (in ESM). |
+| `Tab` | Go to the next entry field, also the report field. |
+| `Space` | Go to the next entry field. The report field is skipped. |
+| `Ctrl+Space` | Go to the next `.`-placeholder in the callsign field. |
+| `?` | Send the entered partial callsign (when in the callsign field) or "nr?" (in any other exchange field). When the callsign field is empty, send "?". |
+| `=` | Repeat the last CW transmission. |
+| `Esc` | Stop transmitting CW. |
+| `2x Esc` | Clear all QSO fields. |
+| `Ctrl+P` | Replace the currently entered exchange values with the predicted exchange. |
 
 # VFO Control
 
