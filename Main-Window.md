@@ -14,11 +14,11 @@ Around the main window's central area you can place several views that provide a
 | --- | --- |
 | Band Matrix | A per band overview of spotted stations, possible points, and multipliers. |
 | Clock | The current wall clock time in UTC. |
-| QSOs | A list of all worked stations in this contest. |
-| [QTCs](https://github.com/ftl/hellocontest/wiki/QTCs) | A list of all submitted QTCs in this contest, if applicable. |
-| [Rate](https://github.com/ftl/hellocontest/wiki/QSO-Rate) | A visual representation of the current rate of QSOs vs. points vs. multipliers. |
-| [Score Graph](https://github.com/ftl/hellocontest/wiki/Score#score-graph) | A visual representation of the worked points and multipliers over time in this contest. |
-| [Score Table](https://github.com/ftl/hellocontest/wiki/Score#score-table) | A per band summary of the worked points and multipliers in this contest. |
+| [QSOs](QSOs-and-Score#qsos-table) | A list of all worked stations in this contest. |
+| [QTCs](QTCs) | A list of all submitted QTCs in this contest, if applicable. |
+| [Rate](QSOs-and-Score#qso-rate) | A visual representation of the current rate of QSOs vs. points vs. multipliers. |
+| [Score Graph](QSOs-and-Score#score-graph) | A visual representation of the worked points and multipliers over time in this contest. |
+| [Score Table](QSOs-and-Score#score-table) | A per band summary of the worked points and multipliers in this contest. |
 
 Use the Window menu to add any view to the main window.
 
@@ -116,7 +116,7 @@ Below the input fields, you see buttons for sending the CW macros (3). Their con
 <!-- screenshot (CWT): the CW macros plus the ESM/workmode area, nubers 1-5 mark the areas described in the paragraph above and below -->
 ![CW macro buttons](./screenshots/main_window_macros_cwt.png)
 
-To change the macro contents, click on the `Macros...` button (4). It opens a dialog to configure all macros. For more details about the supported placeholders in CW macros and the configuration of presets, please have a look at [Configuration, Keyer Presets](https://github.com/ftl/hellocontest/wiki/Configuration#keyer-presets).
+To change the macro contents, click on the `Macros...` button (4). It opens a dialog to configure all macros. For more details about the supported placeholders in CW macros and the configuration of presets, please have a look at [Configuration, Keyer Presets](Configuration#keyer-presets).
 
 <!-- screenshot (CWT): the macros dialog -->
 ![CW macro settings](./screenshots/macros_dialog_cwt.png)
@@ -174,7 +174,7 @@ The parrot stops either when text is entered into the callsign field, or when th
 
 # Status of External Systems and Databases
 
-The main window's bottom line shows indicators for the availability of external systems and [databases](https://github.com/ftl/hellocontest/wiki/External-Databases) that are used by *Hello Contest*. Each indicator is grayed out, if the corresponding system or database is currently not available.
+The main window's bottom line shows indicators for the availability of external systems and [databases](External-Databases) that are used by *Hello Contest*. Each indicator is grayed out, if the corresponding system or database is currently not available.
 
 <!-- screenshot (CWT): the status bar with all indicators visible -->
 ![main status](./screenshots/main_window_status_bar_cwt.png)
@@ -183,8 +183,8 @@ The main window's bottom line shows indicators for the availability of external 
 |-|-|
 | Radio | *Hello Contest* can communicate with the selected radio. (Radio menu) |
 | CW | *Hello Contest* can communicate with the selected CW keyer. (Radio menu) |
-| DXCC | *Hello Contest* has access to the latest DXCC database ([cty.dat](https://github.com/ftl/hellocontest/wiki/External-Databases#amateur-radio-country-list)). |
-| SCP | *Hello Contest* has access to the latest [Super Check Partial](https://github.com/ftl/hellocontest/wiki/External-Databases#super-check-partial-database) database. |
-| CH | *Hello Contest* has access to the selected call history file ([Contest Settings, Call History](https://github.com/ftl/hellocontest/wiki/External-Databases#call-history-files)) |
+| DXCC | *Hello Contest* has access to the latest DXCC database ([cty.dat](External-Databases#amateur-radio-country-list)). |
+| SCP | *Hello Contest* has access to the latest [Super Check Partial](External-Databases#super-check-partial-database) database. |
+| CH | *Hello Contest* has access to the selected call history file ([Contest Settings, Call History](External-Databases#call-history-files)) |
 | Map | The websocket endpoint for HamDXMap is active. |
-| RMT | The [remote interface](https://github.com/ftl/hellocontest/wiki/Remote-Interface) is enabled. |
+| RMT | The [remote interface](Remote-Interface) is enabled. |

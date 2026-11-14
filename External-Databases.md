@@ -20,6 +20,6 @@ Source: http://supercheckpartial.com/
 
 A call history file contains the callsigns and exchanges (plus optional additional information) of contesters that were active in a specific contest. The most prominent source of call history files is the [N1MM logging software](https://n1mmwp.hamdocs.com/). Hello Contest is also able to export a call history from a contest log.
 
-Since the call history files are very individual for each contest, they are not automatically downloaded. Please refer to [Contest Settings, Call History](https://github.com/ftl/hellocontest/wiki/Contest-Settings#call-history) for more information about how to use a call history file in Hello Contest.
+Since the call history files are very individual for each contest, they are not automatically downloaded. Please refer to [Contest Settings, Call History](Contest-Settings#call-history) for more information about how to use a call history file in Hello Contest.
 
 Source: https://n1mmwp.hamdocs.com/mmfiles/categories/callhistory/

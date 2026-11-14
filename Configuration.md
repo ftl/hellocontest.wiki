@@ -101,7 +101,7 @@ The `parrot_interval_seconds` setting defines the duration of a full interval of
 
 # Keyer Presets
 
-Keyer presets are a named set of keyer macros for s&p and run working mode. Hello Contest currently supports four macros per working mode. You can select the active preset in the [CW macros dialog](https://github.com/ftl/hellocontest/wiki/Main-Window#cw-macros). If you make any changes to the macros in this dialog, those changes are stored with the contest log file.
+Keyer presets are a named set of keyer macros for s&p and run working mode. Hello Contest currently supports four macros per working mode. You can select the active preset in the [CW macros dialog](Main-Window#cw-macros). If you make any changes to the macros in this dialog, those changes are stored with the contest log file.
 
 ```
 "keyer_presets": [
@@ -227,7 +227,7 @@ The remote server is configured using the `remote_server` field:
 }
 ```
 
-For a detailed description see [Remote Interface](https://github.com/ftl/hellocontest/wiki/Remote-Interface)
+For a detailed description see [Remote Interface](Remote-Interface)
 
 # Keybindings
 

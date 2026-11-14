@@ -33,7 +33,7 @@ Response:
   or a parameter value could not be parsed. The response body contains the
   error message.
 
-The action ID corresponds to a keyboard action, which a are listed [here](https://github.com/ftl/hellocontest/wiki/Configuration#keybindings).
+The action ID corresponds to a keyboard action, which a are listed [here](Configuration#keybindings).
 
 Example:
 ```

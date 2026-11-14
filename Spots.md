@@ -2,7 +2,7 @@ The Spots window shows a list of spotted stations on a specific band. You can us
 
 # Setting Up the Spot List
 
-1. Configure at least one spot source in the configuration file, as described in [Configuration, Spot Sources](https://github.com/ftl/hellocontest/wiki/Configuration#spot-sources).
+1. Configure at least one spot source in the configuration file, as described in [Configuration, Spot Sources](Configuration#spot-sources).
 2. Activate the spot source in the Bandmap menu.
 
 ![menu bandmap](https://github.com/ftl/hellocontest/assets/340928/5ccfaaab-12e3-493a-add1-6a49e4aec532)
@@ -46,4 +46,4 @@ Hello Contest distinguishes between different types of spot sources, where each 
 | rbn | yellow | DA0BCC | a dx cluster that provides spots from remotely running rbn skimmers |
 | cluster | cyan | W1WA | a dx cluster that provides spots reported by humans |
 
-See also [Configuration, Spot Sources](https://github.com/ftl/hellocontest/wiki/Configuration#spot-sources).
+See also [Configuration, Spot Sources](Configuration#spot-sources).
