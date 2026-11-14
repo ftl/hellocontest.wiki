@@ -54,6 +54,34 @@ Clicking on a spot tunes the VFO to this spot's frequency. You can use the follo
 | `Ctrl+N` | move to the spot closest by frequency |
 | `Ctrl+Shift+N` | move to the most valuable spot in the table |
 
+# Parking a QSO
+
+Sometimes you cannot complete a QSO immediately, for example when the other station is in
+a pile-up. You can park the QSO at its frequency and continue it later.
+
+Enter the data that you already copied into the entry fields, then press `Ctrl+M`
+(*Bandmap > Mark in Bandmap*). *Hello Contest* puts a marker with the next free number on
+the frequency of the focused VFO, and keeps the callsign and the exchange with it. The
+callsign can also be incomplete or invalid.
+
+To give the marker a number of your choice, enter a colon and the number into the callsign
+field, for example `:1`, and press `Enter`.
+
+The marker is shown in the spots table as a row with its number and the parked callsign,
+for example `1: DL1ABC`.
+
+To continue the QSO, enter the at sign and the number of the marker into the callsign
+field, for example `@1`, and press `Enter`. You can also select the marker row with the
+mouse, or with the keys of the table navigation. The VFO goes to the frequency of the
+marker, and the entry fields show the data that you parked.
+
+When the QSO is complete, or when you do not need the marker any more, press `Ctrl+Shift+D`
+(*Bandmap > Delete Marker*) to delete the marker on the frequency of the focused VFO.
+
+**Note:** `Ctrl+M` makes a marker only when the callsign field is empty or contains an
+incomplete callsign. With a complete and valid callsign, `Ctrl+M` adds a manual spot to the
+spots list instead.
+
 # Band Matrix
 
 <!-- screenshot (CWT): the band matrix view filled with example spot data on all bands -->
