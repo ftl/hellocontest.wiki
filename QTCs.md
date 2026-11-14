@@ -1,6 +1,7 @@
-Hello Contest allows to log sent and received QTCs. To enable this feature, check the box "QTCs" in the settings dialog's **Contest** section under *Operation Mode*. The feature is automatically enabled if you choose a contest definition that allows QTCs (for example the [Worked All Europe DX Contest](https://www.waedc.de/)).
+*Hello Contest* also allows to log sent and received QTCs. To enable this feature, check the box "QTCs" in the settings dialog's **Contest** section under *Operation Mode*. The feature is automatically enabled if you choose a contest definition that allows QTCs (for example the [Worked All Europe DX Contest](https://www.waedc.de/)).
 
-![QTC Settings](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/contest_settings_qtc.png)
+<!-- screenshot (WAEDC): the "contest" area in the contest settings dialog with the "Enable QTCs" checkbox checked and highlighted -->
+![QTC Settings](./screenshots/contest_settings_qtc_waedc.png)
 
 When QTCs are enabled, 
 - you see a list of all sent and received QTCs in the main window below the logged QSOs,
@@ -11,12 +12,21 @@ When QTCs are enabled,
 - the spots table shows the sent and received QTCs of a station in a separate column,
 - the logged QTCs are exported in the Cabrillo format.
 
+# QTCs Table
+
+<!-- screenshot (WAEDC): the QTCs table filled with example QTCs from the WAEDC -->
+![QTCs table](./screenshots/qtcs_table_filled_waedc.png)
+
+The QTCs table view lists all QTCs that were sent or received during the current contest.
+
 # Sending QTCs
+
 As callsign of the recipient, the callsign of the last QSO is used by default. If you want to send QTCs to a different station, enter the callsign into the *Their Callsign* field of the main window before opening the *Send QTCs* dialog.
 
 To open the *Send QTCs* dialog, press the `F5` key or select *Edit > Send QTCs* in the main menu. Hello Contest automatically prepares a list of QTCs (max. 10) for sending.
 
-![Send QTC Dialog](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/send_qtcs.png)
+<!-- screenshot (WAEDC): the QTC dialog in "send" mode filled with example data -->
+![Send QTC Dialog](./screenshots/send_qtcs_waedc.png)
 
 The process of sending QTCs consists of four steps:
 1. offering the QTCs
@@ -31,11 +41,13 @@ You can navigate through this process, either by using the buttons in the dialog
 - `ESC ESC` stops the CW keyer and closes the dialog without logging the QTC series
 
 # Receiving QTCs
+
 As callsign of the sender, the callsign of the last QSO is used by default. If you want to receive QTCs from a different station, enter the callsign into the *Their Callsign* field of the main window before opening the *Receive QTCs* dialog.
 
 To open the *Receive QTCs* dialog, press the `F6` key or select *Edit > Receive QTCs* in the main menu
 
-![Receive QTC Dialog](https://github.com/ftl/hellocontest/blob/master/docs/screenshots/receive_qtcs.png)
+<!-- screenshot (WAEDC): the QTC dialog in "receive" mode filled with example data -->
+![Receive QTC Dialog](./screenshots/receive_qtcs_waedc.png)
 
 The process of receiving QTCs consists of four steps:
 1. requesting the QTCs
