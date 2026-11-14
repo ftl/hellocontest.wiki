@@ -8,6 +8,8 @@
 <!-- screenshot (CWT): main window with a single-VFO radio in s&p mode, with a CWT contest log open, without any open view -->
 ![main basic](./screenshots/main_window_basic_cwt.png)
 
+# Additional Information
+
 Around the main window's central area you can place several views that provide additional information, for example about the contest:
 
 | View | Purpose |

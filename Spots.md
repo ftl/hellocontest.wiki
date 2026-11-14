@@ -1,49 +1,62 @@
-The Spots window shows a list of spotted stations on a specific band. You can use several sources for spots, including DX clusters, the [reverse beacon network](https://reversebeacon.net/), a locally running skimmer (for example [SDC](http://www.lw-sdc.com/) or [CWSkimmer](https://www.dxatlas.com/CwSkimmer/), or even add a station manually to the list (Bandmap > Mark in Bandmap, Ctrl+M).
+*Hello Contest* shows a list of spotted stations in a separate window. To open it, click on *Window > Spots* in the main menu. 
 
-# Setting Up the Spot List
+<!-- screenshot (CWT): the bare spot window without any views but filled with demo spots, filtered to "focused" band and mode -->
+![basic spots window](./screenshots/spots_window_filled_cwt.png)
+
+The Spots table in the window's center shows a list of spotted stations. You can use several sources for spots, including DX clusters, the [reverse beacon network](https://reversebeacon.net/), a locally running skimmer (for example [SDRainer](https://github.com/ftl/sdrainer), [SDC](http://www.lw-sdc.com/), or [CWSkimmer](https://www.dxatlas.com/CwSkimmer/), or even add a station manually to the list (*Bandmap > Mark in Bandmap*, `Ctrl+M`).
+
+Like in the main window, you can show views with [additional information](Main-Window#additional-information) around the spots table. Open the view using the corresponding item in the *Window* menu. Each view initially opens on the main window. To move it into the spots window, right-click on the view and select *Move to spot window* in the view's context menu.
+
+# Setting Up the Spot Sources
 
 1. Configure at least one spot source in the configuration file, as described in [Configuration, Spot Sources](Configuration#spot-sources).
-2. Activate the spot source in the Bandmap menu.
+2. Restart *Hello Contest* to apply the configuration changes.
+3. Activate the spot source in the Bandmap menu.
 
-![menu bandmap](https://github.com/ftl/hellocontest/assets/340928/5ccfaaab-12e3-493a-add1-6a49e4aec532)
+You can activate multiple spot sources. The Spots list will show the spots from all active sources and combine correspondig spots from different sources into one list item.
 
-You can activate multiple spot sources. The Spots list will show the spots from all active sources.
+# Filtering Options
 
-# Band Selection
+Above the spots table there is an expandable area to configure several filtering options and the table's sorting order. 
 
-Above the list there is a row of buttons for all the bands that the current contest is running on.
+<!-- screenshot (CWT): the spots table filter area in exapnded state, selected focused for band and mode and "all" for value, sorting by frequency descending -->
+![spots filtering](./screenshots/spots_filtering_expanded_cwt.png)
 
-![spots band selection](https://github.com/ftl/hellocontest/assets/340928/b2065b3a-c039-4588-8935-3419de49dd58)
+Spots can be filtered by
+- Band
+- Mode
+- Value
 
-A single click on one of the buttons switches the spot list to this band, the band of the VFO stays the same. A colored marker on the top of the band buttons indicates, which band is currently visible.
+For band and mode there are special options besides the actual values for band or mode:
 
-A double click on one of the buttons switches the VFO and the spot list to this band. A black marker on the bottom of the band buttons indicates, which band is currently active.
+| Option | Description |
+|-|-|
+| All | matches all bands or modes |
+| VFO1 | matches the band or mode selected on VFO1 |
+| VFO2 | matches the band or mode selected on VFO2 (experimental) |
+| Focused | matches the band or mode on the currently focused VFO (experimental) |
+| Contest | matches all bands or modes of the current contest |
 
-On each band button there are indicators for the number of the currently spotted number of points and multis on this band. The biggest numbers of points and multis are additionally marked with color to catch the eye.
+# Spot Value
 
-# Frequency Indicator
+The "Value" property of a spot is calculated from its actual score (points, multis) that gets weighted by the spots age. This means a spot that is older will have a lower "value" than a spot with equal point and multi score that was more recently received.
 
-The first column of the spot list uses the following indicators to highlight some special entries:
+You can filter out all spots that have a value equal to 0, or all spots that are no multipliers. This in combination with the sorting by value can push the most valuable spot to the top of the spots table.
 
-| Indicator | Meaning |
-| --- | --- |
-| H | spot with the highest value, tune to this spot with `Ctrl+Shift+N` |
-| > | currently selected spot |
-| &#124; | spots within proximity of the current frequency |
-| N | spot closest to but within proximity to the current frequency, tune to this spot with `Ctrl+N` |
+# Navigation and Tuning
 
-# Spot Colors
+Clicking on a spot tunes the VFO to this spot's frequency. You can use the following keyboard shortcuts to navigate through the spots table:
 
-Hello Contest distinguishes between different types of spot sources, where each type has a certain degree of reliability and a color code assigned. When a spot is coming from multiple sources, the color of this spot is determined by its most reliable source.
+| Shortcut | Description |
+|-|-|
+| `Ctrl+Up` | move to the next spot up the table |
+| `Ctrl+Down` | move to the next spot down the table |
+| `Ctrl+N` | move to the spot closest by frequency |
+| `Ctrl+Shift+N` | move to the most valuable spot in the table |
 
-![spots colors](https://github.com/ftl/hellocontest/assets/340928/60eac309-b70d-4439-afc5-bce00be2e454)
+# Band Matrix
 
-| Spot Type | Color | Screenshot Example | Description |
-|-|-|-|-|
-| worked | gray | PA0ABC | already worked station |
-| manual | white | G0ABC | manually marked in the bandmap (Bandmap > Mark in Bandmap) |
-| skimmer | fuchsia | DA0HQ | a locally running skimmer that only spots stations you can actually hear |
-| rbn | yellow | DA0BCC | a dx cluster that provides spots from remotely running rbn skimmers |
-| cluster | cyan | W1WA | a dx cluster that provides spots reported by humans |
+<!-- screenshot (CWT): the band matrix view filled with example spot data on all bands -->
+![band matrix](./screenshots/band_matrix_filled_cwt.png)
 
-See also [Configuration, Spot Sources](Configuration#spot-sources).
+The Band Matrix view shows the current number of spots, points, and multipliers for each band of the current contest. It also indicates which band is currently selected on the VFO. By clicking into a band's row, you can select this band on the VFO.
