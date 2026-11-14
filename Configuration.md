@@ -239,67 +239,73 @@ You can configure the keybindings of all actions and override their default shor
 }
 ```
 
-| Action ID                       | Name                                                | Default Shortcut |
-|---------------------------------|-----------------------------------------------------|------------------|
-| bandmap.goto_highest_value_spot | Go to the spot with the highest predicted value     | Ctrl+Shift+N     |
-| bandmap.goto_nearest_spot       | Go to the spot closest to the current frequency     | Ctrl+N           |
-| bandmap.goto_next_spot_down     | Goto Next Spot Down                                 | Ctrl+Down        |
-| bandmap.goto_next_spot_up       | Goto Next Spot Up                                   | Ctrl+Up          |
-| bandmap.mark                    | Mark In Bandmap                                     | Ctrl+M           |
-| bandmap.send_spots_to_tci       | Send Spots to TCI                                   |                  |
-| entry.clear                     | Clear the entry fields                              |                  |
-| entry.edit_last_qso             | Select the last QSO for editing                     | Ctrl+L           |
-| entry.enable_esm                | Enable ESM                                          | Ctrl+Shift+M     |
-| entry.focus_vfo1                | Set the focused VFO to VFO 1                        | F9               |
-| entry.focus_vfo2                | Set the focused VFO to VFO 2                        | F10              |
-| entry.goto_entry_field          | Focus the entry field                               | Ctrl+E           |
-| entry.log_qso                   | Log QSO                                             | Ctrl+Return      |
-| entry.next_esm_step             | Execute the next ESM step                           |                  |
-| entry.offer_qtc                 | Offer QTC                                           | F5               |
-| entry.refresh_prediction        | Refresh the exchange prediction                     | Ctrl+P           |
-| entry.request_qtc               | Request QTC                                         | F6               |
-| entry.select_best_match         | Select the best matching callsign                   | Alt+Return       |
-| entry.start_parrot              | Start the keyer parrot                              | Ctrl+F1          |
-| entry.toggle_focused_vfo        | Switch focus between VFO 1 and VFO 2                | F8               |
-| entry.workmode_run              | Run                                                 | Ctrl+R           |
-| entry.workmode_sp               | SP                                                  | Ctrl+S           |
-| file.config_file                | Open the configuration file in the external editor  | Ctrl+Shift+.     |
-| file.export_adif                | Export the log as ADIF file                         |                  |
-| file.export_cabrillo            | Export the log as Cabrillo file                     |                  |
-| file.export_callhistory         | Export a call history file based on the contest log |                  |
-| file.export_csv                 | Export the log as CSV file                          |                  |
-| file.export_summary             | Export the contest summary                          |                  |
-| file.new                        | Create a new contest log                            | Ctrl+N           |
-| file.open                       | Open a contest log                                  | Ctrl+O           |
-| file.open_rules                 | Open Contest Rules Page                             |                  |
-| file.open_upload                | Open Contest Upload Page                            |                  |
-| file.quit                       | Quit                                                | Ctrl+Q           |
-| file.save_as                    | Save As                                             |                  |
-| file.settings                   | Contest Settings                                    | Ctrl+.           |
-| help.about                      | Show the about dialog                               |                  |
-| help.sponsors                   | Open the sponsors page in the webbrowser            |                  |
-| help.wiki                       | Open the manual in the webbrowser                   |                  |
-| keyer.send_macro_1              | Send the keyer macro #1                             | F1               |
-| keyer.send_macro_2              | Send the keyer macro #2                             | F2               |
-| keyer.send_macro_3              | Send the keyer macro #3                             | F3               |
-| keyer.send_macro_4              | Send the keyer macro #4                             | F4               |
-| keyer.speed_down                | Decrease the keyer speed                            | Ctrl+Alt+Down    |
-| keyer.speed_up                  | Increase the keyer speed                            | Ctrl+Alt+Up      |
-| radio.frequency_down            | Decrease the frequency of the focused VFO           | Alt+Down         |
-| radio.frequency_up              | Increase the frequency of the focused VFO           | Alt+Up           |
-| radio.mute_audio_vfo1           | Mute audio on VFO 1                                 |                  |
-| radio.mute_audio_vfo2           | Mute audio on VFO 2                                 |                  |
-| radio.toggle_audio_vfo1         | Toggle audio on VFO 1                               |                  |
-| radio.toggle_audio_vfo2         | Toggle audio on VFO 2                               |                  |
-| radio.unmute_audio_vfo1         | Unmute audio on VFO 1                               |                  |
-| radio.unmute_audio_vfo2         | Unmute audio on VFO 2                               |                  |
-| radio.xit_active                | Activate the XIT for the search & pounce workmode   | Ctrl+Shift+X     |
-| radio.xit_down                  | Decrease the XIT offset                             | Alt+Shift+Down   |
-| radio.xit_up                    | Increase the XIT offset                             | Alt+Shift+Up     |
-| window.show_clock               | Show the UTC clock                                  |                  |
-| window.show_qsos                | Show the QSOs list                                  |                  |
-| window.show_qtcs                | Show the QTCs list                                  |                  |
-| window.show_rate                | Show the QSO rate                                   |                  |
-| window.show_score_graph         | Show the score graph                                |                  |
-| window.show_score_table         | Show the score table                                |                  |
-| window.show_spots               | Show the spots table                                |                  |
+| Action ID                       | Name                                                                        | Default Shortcut |
+|---------------------------------|-----------------------------------------------------------------------------|------------------|
+| bandmap.delete_marker           | Delete the marker on the frequency of the focused VFO                       | Ctrl+Shift+D     |
+| bandmap.goto_cq_frequency       | Go to the frequency of the CQ marker                                        | Ctrl+Shift+C     |
+| bandmap.goto_highest_value_spot | Go to the spot with the highest predicted value                             | Ctrl+Shift+N     |
+| bandmap.goto_nearest_spot       | Go to the spot closest to the current frequency                             | Ctrl+N           |
+| bandmap.goto_next_spot_down     | Goto Next Spot Down                                                         | Ctrl+Down        |
+| bandmap.goto_next_spot_up       | Goto Next Spot Up                                                           | Ctrl+Up          |
+| bandmap.ignore_spot             | Take the value from the spot on the frequency of the focused VFO            | Ctrl+I           |
+| bandmap.mark                    | Mark In Bandmap                                                             | Ctrl+M           |
+| bandmap.restore_spot            | Give the value back to the ignored spot on the frequency of the focused VFO | Ctrl+Shift+I     |
+| bandmap.send_spots_to_tci       | Send Spots to TCI                                                           |                  |
+| entry.clear                     | Clear the entry fields                                                      |                  |
+| entry.edit_last_qso             | Select the last QSO for editing                                             | Ctrl+L           |
+| entry.enable_esm                | Enable ESM                                                                  | Ctrl+Shift+M     |
+| entry.focus_vfo1                | Set the focused VFO to VFO 1                                                | F9               |
+| entry.focus_vfo2                | Set the focused VFO to VFO 2                                                | F10              |
+| entry.goto_entry_field          | Focus the entry field                                                       | Ctrl+E           |
+| entry.log_qso                   | Log QSO                                                                     | Ctrl+Return      |
+| entry.next_esm_step             | Execute the next ESM step                                                   |                  |
+| entry.offer_qtc                 | Offer QTC                                                                   | F5               |
+| entry.refresh_prediction        | Refresh the exchange prediction                                             | Ctrl+P           |
+| entry.request_qtc               | Request QTC                                                                 | F6               |
+| entry.select_best_match         | Select the best matching callsign                                           | Alt+Return       |
+| entry.start_parrot              | Start the keyer parrot                                                      | Ctrl+F1          |
+| entry.toggle_focused_vfo        | Switch focus between VFO 1 and VFO 2                                        | F8               |
+| entry.workmode_run              | Run                                                                         | Ctrl+R           |
+| entry.workmode_sp               | SP                                                                          | Ctrl+S           |
+| file.config_file                | Open the configuration file in the external editor                          | Ctrl+Shift+.     |
+| file.export_adif                | Export the log as ADIF file                                                 |                  |
+| file.export_cabrillo            | Export the log as Cabrillo file                                             |                  |
+| file.export_callhistory         | Export a call history file based on the contest log                         |                  |
+| file.export_csv                 | Export the log as CSV file                                                  |                  |
+| file.export_summary             | Export the contest summary                                                  |                  |
+| file.new                        | Create a new contest log                                                    |                  |
+| file.open                       | Open a contest log                                                          | Ctrl+O           |
+| file.open_rules                 | Open Contest Rules Page                                                     |                  |
+| file.open_upload                | Open Contest Upload Page                                                    |                  |
+| file.quit                       | Quit                                                                        | Ctrl+Q           |
+| file.save_as                    | Save As                                                                     |                  |
+| file.settings                   | Contest Settings                                                            | Ctrl+.           |
+| help.about                      | Show the about dialog                                                       |                  |
+| help.sponsors                   | Open the sponsors page in the webbrowser                                    |                  |
+| help.wiki                       | Open the manual in the webbrowser                                           |                  |
+| keyer.send_macro_1              | Send the keyer macro #1                                                     | F1               |
+| keyer.send_macro_2              | Send the keyer macro #2                                                     | F2               |
+| keyer.send_macro_3              | Send the keyer macro #3                                                     | F3               |
+| keyer.send_macro_4              | Send the keyer macro #4                                                     | F4               |
+| keyer.speed_down                | Decrease the keyer speed                                                    | Ctrl+Alt+Down    |
+| keyer.speed_up                  | Increase the keyer speed                                                    | Ctrl+Alt+Up      |
+| radio.dial_active               | Activate the HamDial device                                                 |                  |
+| radio.frequency_down            | Decrease the frequency of the focused VFO                                   | Alt+Down         |
+| radio.frequency_up              | Increase the frequency of the focused VFO                                   | Alt+Up           |
+| radio.incremental_tuning_down   | Decrease the RIT or XIT offset of the focused VFO                           | Alt+Shift+Down   |
+| radio.incremental_tuning_toggle | Toggle the RIT or XIT of the focused VFO                                    | Ctrl+Shift+X     |
+| radio.incremental_tuning_up     | Increase the RIT or XIT offset of the focused VFO                           | Alt+Shift+Up     |
+| radio.rit_active                | Activate the RIT for the run workmode                                       |                  |
+| radio.rit_down                  | Decrease the RIT offset                                                     |                  |
+| radio.rit_up                    | Increase the RIT offset                                                     |                  |
+| radio.xit_active                | Activate the XIT for the search & pounce workmode                           |                  |
+| radio.xit_down                  | Decrease the XIT offset                                                     |                  |
+| radio.xit_up                    | Increase the XIT offset                                                     |                  |
+| window.show_band_matrix         | Show the band matrix                                                        |                  |
+| window.show_clock               | Show the UTC clock                                                          |                  |
+| window.show_qsos                | Show the QSOs list                                                          |                  |
+| window.show_qtcs                | Show the QTCs list                                                          |                  |
+| window.show_rate                | Show the QSO rate                                                           |                  |
+| window.show_score_graph         | Show the score graph                                                        |                  |
+| window.show_score_table         | Show the score table                                                        |                  |
+| window.show_spots               | Show the spots table                                                        |                  |
