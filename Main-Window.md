@@ -5,8 +5,8 @@
 - macro buttons for the CW keyer
 - status indicators for all integrated external systems and databases
 
-<!-- screenshot: main window with a single-VFO radio in s&p mode, with a CWT contest log open, without any open view -->
-![main basic](./screenshots/main_window_basic.png)
+<!-- screenshot (CWT): main window with a single-VFO radio in s&p mode, with a CWT contest log open, without any open view -->
+![main basic](./screenshots/main_window_basic_cwt.png)
 
 Around the main window's central area you can place several views that provide additional information, for example about the contest:
 
@@ -22,8 +22,8 @@ Around the main window's central area you can place several views that provide a
 
 Use the Window menu to add any view to the main window.
 
-<!-- screenshot: main window with the QSOs, Rate, Score Table and Score Graph views open, filled with demo data -->
-![main raw](./screenshots/main_window_filled.png)
+<!-- screenshot (CWT): main window with the QSOs, Rate, Score Table and Score Graph views open, filled with demo data -->
+![main raw](./screenshots/main_window_filled_cwt.png)
 
 # QSO Input
 
@@ -36,8 +36,8 @@ Use the Window menu to add any view to the main window.
 
 ## Using Predicted Information
 
-<!-- screenshot: VFO area of the active VFO 1 with a callsign entered, supercheck, callinfo, and predicted exchange is visible, numbers 1-4 mark the areas described in the list below -->
-![main qso input](./screenshots/main_window_entry.png)
+<!-- screenshot (CWT): VFO area of the active VFO 1 with a callsign entered, supercheck, callinfo, and predicted exchange is visible, numbers 1-4 mark the areas described in the list below -->
+![main qso input](./screenshots/main_window_entry_cwt.png)
 
 If a callsign or an exchange value can be predicted, this information is shown in the line above the entry fields:
 
@@ -50,8 +50,8 @@ If a callsign or an exchange value can be predicted, this information is shown i
 
 When entering a callsign, the main window shows the best matching callsigns from the [super check partial database](https://supercheckpartial.com/). 
 
-<!-- screenshot: supercheck partial line for the callsign AA3B that contains also the callsigns AA3OB, 9A3B, and AA3D described in the list below -->
-![super check partial matches](./screenshots/main_window_supercheck.png)
+<!-- screenshot (CWT): supercheck partial line for the callsign AA3B that contains also the callsigns AA3OB, 9A3B, and AA3D described in the list below -->
+![super check partial matches](./screenshots/main_window_supercheck_cwt.png)
 
 The differences to the entered callsign are marked with different formatting:
 - _italic_ for an additional character (e.g. AA3OB)
@@ -102,8 +102,8 @@ The callsign field also accepts some commands. Just enter the command and hit th
 
 Above the QSO input fields, the current frequency of your radio's VFO is displayed.
 
-<!-- screenshot: VFO control area of the active VFO 1 -->
-![main vfo control](./screenshots/main_window_vfo.png)
+<!-- screenshot (CWT): VFO control area of the active VFO 1 -->
+![main vfo control](./screenshots/main_window_vfo_cwt.png)
 
 You can also switch the band and the mode.
 
@@ -113,13 +113,13 @@ The `XIT` or `RIT` checkbox enables the automatic control of the XIT/RIT functio
 
 Below the input fields, you see buttons for sending the CW macros (3). Their content depends on the currently selected working mode: "Search& Pounce" (s&p) or "Run". The working mode can be selected with the radio buttons above the macro buttons (1).
 
-<!-- screenshot: the CW macros plus the ESM/workmode area, nubers 1-5 mark the areas described in the paragraph above and below -->
-![CW macro buttons](./screenshots/main_window_macros.png)
+<!-- screenshot (CWT): the CW macros plus the ESM/workmode area, nubers 1-5 mark the areas described in the paragraph above and below -->
+![CW macro buttons](./screenshots/main_window_macros_cwt.png)
 
 To change the macro contents, click on the `Macros...` button (4). It opens a dialog to configure all macros. For more details about the supported placeholders in CW macros and the configuration of presets, please have a look at [Configuration, Keyer Presets](https://github.com/ftl/hellocontest/wiki/Configuration#keyer-presets).
 
-<!-- screenshot: the macros dialog -->
-![CW macro settings](./screenshots/macros_dialog.png)
+<!-- screenshot (CWT): the macros dialog -->
+![CW macro settings](./screenshots/macros_dialog_cwt.png)
 
 If you change the CW macros, those changes are automatically saved in the contest log file. After a restart of *Hello Contest*, those settings are still effective. Your changes have no effect on the default macro settings defined in the configuration file. This way, you can adapt your macros on the fly during the contest, and keep your presets untouched in the configuration file.
 
@@ -176,8 +176,8 @@ The parrot stops either when text is entered into the callsign field, or when th
 
 The main window's bottom line shows indicators for the availability of external systems and [databases](https://github.com/ftl/hellocontest/wiki/External-Databases) that are used by *Hello Contest*. Each indicator is grayed out, if the corresponding system or database is currently not available.
 
-<!-- screenshot: the status bar with all indicators visible -->
-![main status](./screenshots/main_window_status_bar.png)
+<!-- screenshot (CWT): the status bar with all indicators visible -->
+![main status](./screenshots/main_window_status_bar_cwt.png)
 
 | Indicator | Meaning |
 |-|-|
